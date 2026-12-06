@@ -1,0 +1,92 @@
+{
+  "brand": "Platform Name",
+  "pageTitle": "Platform Name — A clear start",
+  "hero": {
+    "title": "A clear start for what comes next.",
+    "description": "Bring your platform's story, tools, and next step into one considered experience.",
+    "action": "Explore the framework",
+    "note": "A flexible starting point. Your content makes it yours.",
+    "artCaption": "An idea, with room to move"
+  },
+  "framework": {
+    "title": "Good structure leaves space for better ideas.",
+    "description": "Start with the parts people need to understand. Shape the details around your own product, voice, and evidence."
+  },
+  "features": [
+    {
+      "title": "A clear first step",
+      "description": "Give visitors a simple way to understand where to begin.",
+      "note": "Discover"
+    },
+    {
+      "title": "Room for the details",
+      "description": "Organize useful information so it is easier to scan and compare.",
+      "note": "Explore"
+    },
+    {
+      "title": "A thoughtful next move",
+      "description": "Make the next action easy to find without adding pressure.",
+      "note": "Continue"
+    }
+  ],
+  "slider": {
+    "title": "A useful page, in a few clear moves.",
+    "description": "Move through these starting points with a click, a key, or a swipe.",
+    "slides": [
+      {
+        "label": "Direction",
+        "title": "Keep the first step visible.",
+        "description": "Give the visitor one clear starting point, then let supporting information unfold in its own space."
+      },
+      {
+        "label": "Structure",
+        "title": "Make the details easy to scan.",
+        "description": "Use a consistent rhythm so each section answers one useful question at a time."
+      },
+      {
+        "label": "Action",
+        "title": "Let the next move feel natural.",
+        "description": "Connect the information on the page to a clear, relevant action for your audience."
+      }
+    ]
+  },
+  "stats": {
+    "title": "The building blocks are already here.",
+    "note": "Counts describe the editable starter itself, not customer or performance results.",
+    "items": [
+      {
+        "value": 4,
+        "label": "interaction patterns"
+      },
+      {
+        "value": 8,
+        "label": "content zones"
+      }
+    ]
+  },
+  "faq": {
+    "title": "A few things worth knowing.",
+    "items": [
+      {
+        "question": "What can I change?",
+        "answer": "The layout, labels, and copy are designed to be adapted to your own project."
+      },
+      {
+        "question": "Where does the page content live?",
+        "answer": "Editable sample copy and repeated content items are kept in content.json."
+      },
+      {
+        "question": "Does the page rely on a remote font or script?",
+        "answer": "No. The starter uses local styles and vanilla JavaScript so it can be developed without runtime third-party assets."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Bring your next idea into focus.",
+    "description": "Replace the sample content with the details that matter to your visitors.",
+    "action": "Return to the beginning"
+  },
+  "footer": {
+    "note": "Original structure · Neutral sample content · Ready to adapt"
+  }
+}

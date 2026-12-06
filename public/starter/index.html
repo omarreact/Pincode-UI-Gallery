@@ -1,0 +1,185 @@
+<!doctype html>
+<!--
+THESIS: A neutral homepage template that explains a visitor path without borrowing a specific ThemeForest composition.
+OWN-WORLD: Mist-gray canvas, forest-ink blocks, signal-coral route graphics, squared controls, and a system sans stack.
+STORY: Understand the starting point, scan three useful moves, explore perspectives, open answers, and choose a next step.
+FIRST VIEWPORT: Centered 1280px frame; oversized message and action on the left, original route illustration on the right, stacked in that order on mobile.
+FORM: Brief-pinned, original single-page starter; direct build with no ThemeForest reference or external seed.
+-->
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title data-content="pageTitle">Platform Name — A clear start</title>
+    <link rel="stylesheet" href="./assets/tailwind.css">
+    <script defer src="./assets/site.js"></script>
+  </head>
+  <body class="min-w-[320px] bg-[var(--mist)] font-sans text-[var(--ink)] antialiased">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-5 px-5 py-5 sm:px-8 lg:px-12">
+        <a class="brand-mark" href="#top">
+          <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span data-content="brand">Platform Name</span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <a href="#framework">Framework</a>
+          <a href="#stories">Perspectives</a>
+          <a href="#questions">Questions</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="top" class="hero-section px-5 py-14 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
+        <div class="hero-grid mx-auto grid w-full max-w-[1280px] items-center gap-12 lg:grid-cols-[1.02fr_.98fr] lg:gap-16">
+          <div class="hero-copy">
+            <h1 id="hero-title" class="max-w-[13ch] text-[clamp(3.2rem,8vw,7.2rem)] font-semibold leading-[.94] tracking-[-.045em]" data-content="hero.title">A clear start for what comes next.</h1>
+            <p class="hero-description mt-7 max-w-[44ch] text-lg leading-8 sm:text-xl" data-content="hero.description">Bring your platform's story, tools, and next step into one considered experience.</p>
+            <a class="primary-action mt-9 inline-flex min-h-14 items-center gap-6 px-6 py-4 font-semibold" href="#framework">
+              <span data-content="hero.action">Explore the framework</span>
+              <svg aria-hidden="true" viewBox="0 0 20 20" class="h-5 w-5" fill="none"><path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <p class="hero-note mt-5 text-sm" data-content="hero.note">A flexible starting point. Your content makes it yours.</p>
+          </div>
+
+          <figure class="hero-art" aria-label="Abstract route illustration">
+            <div class="art-canvas">
+              <svg viewBox="0 0 640 520" role="img" aria-labelledby="route-title route-description" class="route-illustration">
+                <title id="route-title">A route taking shape</title>
+                <desc id="route-description">An original abstract illustration of a winding path crossing a field of plotted points.</desc>
+                <path class="art-grid" d="M54 78h532M54 166h532M54 254h532M54 342h532M54 430h532M100 48v424M210 48v424M320 48v424M430 48v424M540 48v424"/>
+                <path class="route-shadow" d="M92 382c56-11 60-110 126-112s72 60 128 35 47-132 107-131 66 66 115 18"/>
+                <path class="route-line" d="M92 382c56-11 60-110 126-112s72 60 128 35 47-132 107-131 66 66 115 18"/>
+                <circle cx="92" cy="382" r="13" fill="#e95c3f"/>
+                <circle cx="453" cy="174" r="13" fill="#17372f"/>
+                <circle cx="568" cy="192" r="18" fill="#f3f5f2" stroke="#17372f" stroke-width="5"/>
+                <path d="M85 438h102" stroke="#17372f" stroke-width="2"/>
+                <path d="M474 92h98" stroke="#e95c3f" stroke-width="5"/>
+                <path d="M508 105h64" stroke="#17372f" stroke-width="2"/>
+                <rect x="354" y="350" width="172" height="74" fill="#e95c3f"/>
+                <path d="M378 388h55m-14-14 14 14-14 14" stroke="#17372f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="190" cy="103" r="6" fill="#e95c3f"/>
+                <circle cx="257" cy="103" r="6" fill="#17372f"/>
+                <circle cx="324" cy="103" r="6" fill="#17372f"/>
+              </svg>
+              <span class="art-index" aria-hidden="true">A / 01</span>
+              <span class="art-caption" data-content="hero.artCaption">An idea, with room to move</span>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section id="framework" class="framework-section px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+        <div class="mx-auto grid w-full max-w-[1280px] gap-12 lg:grid-cols-[.72fr_1.28fr] lg:gap-20">
+          <div class="framework-intro">
+            <h2 class="section-title max-w-[10ch] text-4xl font-semibold leading-[1.02] tracking-[-.04em] sm:text-5xl" data-content="framework.title">Good structure leaves space for better ideas.</h2>
+            <p class="section-copy mt-6 max-w-[42ch] leading-7" data-content="framework.description">Start with the parts people need to understand. Shape the details around your own product, voice, and evidence.</p>
+          </div>
+          <ul id="framework-list" class="framework-list" data-repeat="features">
+            <li class="framework-item">
+              <span class="framework-mark" aria-hidden="true"><span></span></span>
+              <div>
+                <h3 class="text-xl font-semibold tracking-[-.025em]" data-content="title">A clear first step</h3>
+                <p class="mt-3 max-w-[48ch] leading-7" data-content="description">Give visitors a simple way to understand where to begin.</p>
+              </div>
+              <p class="framework-note text-sm" data-content="note">01 / Discover</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="stories" class="stories-section px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+        <div class="mx-auto grid w-full max-w-[1280px] gap-10 lg:grid-cols-[.72fr_1.28fr] lg:gap-20">
+          <div>
+            <h2 class="section-title max-w-[10ch] text-4xl font-semibold leading-[1.02] tracking-[-.04em] sm:text-5xl" data-content="slider.title">A useful page, in a few clear moves.</h2>
+            <p class="section-copy mt-6 max-w-[40ch] leading-7" data-content="slider.description">Move through these starting points with a click, a key, or a swipe.</p>
+          </div>
+          <div class="story-slider" data-slider tabindex="0" role="region" aria-label="Starter perspectives">
+            <div class="slider-controls">
+              <span class="slider-count" data-slider-status>1 of 3</span>
+              <div class="flex gap-2">
+                <button class="slider-button" type="button" data-slider-prev aria-label="Previous perspective">
+                  <svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M17 10H4m5 5-5-5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="slider-button" type="button" data-slider-next aria-label="Next perspective">
+                  <svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="slider-viewport" data-slider-viewport>
+              <ul id="story-slides" class="slider-slides" data-repeat="slider.slides">
+                <li class="slider-slide" data-slide>
+                  <p class="slide-label" data-content="label">Direction</p>
+                  <h3 class="slide-title" data-content="title">Keep the first step visible.</h3>
+                  <p class="slide-description" data-content="description">Give the visitor one clear starting point, then let supporting information unfold in its own space.</p>
+                </li>
+              </ul>
+            </div>
+            <div class="slider-pagination" data-slider-dots aria-label="Choose a perspective"></div>
+            <p class="sr-only" data-slider-announcement aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="measure-section px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+        <div class="mx-auto grid w-full max-w-[1280px] gap-12 lg:grid-cols-[.72fr_1.28fr] lg:gap-20">
+          <h2 class="measure-title max-w-[11ch] text-4xl font-semibold leading-[1.02] tracking-[-.04em] sm:text-5xl" data-content="stats.title">The building blocks are already here.</h2>
+          <div>
+            <ul class="measure-list" data-repeat="stats.items">
+              <li class="measure-item">
+                <span class="measure-value" data-content="value" data-counter>4</span>
+                <span class="measure-label" data-content="label">interaction patterns</span>
+              </li>
+            </ul>
+            <p class="measure-note mt-6 max-w-[52ch] text-sm leading-6" data-content="stats.note">Counts describe the editable starter itself, not customer or performance results.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="questions" class="questions-section px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+        <div class="mx-auto grid w-full max-w-[1280px] gap-12 lg:grid-cols-[.72fr_1.28fr] lg:gap-20">
+          <h2 class="section-title max-w-[9ch] text-4xl font-semibold leading-[1.02] tracking-[-.04em] sm:text-5xl" data-content="faq.title">A few things worth knowing.</h2>
+          <div class="accordion-list" data-repeat="faq.items">
+            <details class="accordion-item">
+              <summary data-content="question">What can I change?</summary>
+              <p data-content="answer">The layout, labels, and copy are designed to be adapted to your own project.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
+        <div class="closing-inner mx-auto flex w-full max-w-[1280px] flex-col items-start justify-between gap-10 md:flex-row md:items-end">
+          <div>
+            <h2 class="closing-title max-w-[12ch] text-4xl font-semibold leading-[1.02] tracking-[-.04em] sm:text-6xl" data-content="closing.title">Bring your next idea into focus.</h2>
+            <p class="closing-copy mt-6 max-w-[45ch] leading-7" data-content="closing.description">Replace the sample content with the details that matter to your visitors.</p>
+          </div>
+          <a class="closing-action inline-flex min-h-14 items-center gap-6 px-6 py-4 font-semibold" href="#top">
+            <span data-content="closing.action">Return to the beginning</span>
+            <svg aria-hidden="true" viewBox="0 0 20 20" class="h-5 w-5" fill="none"><path d="M10 17V4m-5 5 5-5 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer px-5 py-8 sm:px-8 lg:px-12">
+      <div class="mx-auto flex w-full max-w-[1280px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <a class="brand-mark" href="#top">
+          <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span data-content="brand">Platform Name</span>
+        </a>
+        <p class="footer-note text-sm" data-content="footer.note">Original structure · Neutral sample content · Ready to adapt</p>
+      </div>
+    </footer>
+
+    <p id="content-error" class="content-error" role="alert" hidden>Page content could not be loaded. Check that content.json is available, then reload.</p>
+  </body>
+</html>
