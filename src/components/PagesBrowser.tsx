@@ -7,10 +7,20 @@ import { MATCH_TOPICS, type DemoPage } from "@/lib/discovery";
 export function PagesBrowser({ pages }: { pages: DemoPage[] }) {
   const [topic, setTopic] = useState<string>("all");
   const [pageType, setPageType] = useState<string>("all");
+  const [category, setCategory] = useState<string>("all");
+  const [source, setSource] = useState<string>("all");
   const [query, setQuery] = useState("");
 
   const pageTypes = useMemo(
     () => ["all", ...Array.from(new Set(pages.map((p) => p.page_type))).sort()],
+    [pages],
+  );
+  const categories = useMemo(
+    () => ["all", ...Array.from(new Set(pages.flatMap((p) => p.design_categories))).sort()],
+    [pages],
+  );
+  const sources = useMemo(
+    () => ["all", ...Array.from(new Set(pages.map((p) => p.source_status))).sort()],
     [pages],
   );
 
@@ -18,13 +28,26 @@ export function PagesBrowser({ pages }: { pages: DemoPage[] }) {
   const visible = pages.filter((p) => {
     if (topic !== "all" && !p.match_topics.includes(topic)) return false;
     if (pageType !== "all" && p.page_type !== pageType) return false;
+    if (category !== "all" && !p.design_categories.includes(category)) return false;
+    if (source !== "all" && p.source_status !== source) return false;
     if (!q) return true;
-    const hay = [p.title, p.page_type, p.why_selected, p.pick_slug, p.design_slug, ...p.match_topics, ...p.design_categories]
+    const hay = [
+      p.title,
+      p.page_type,
+      p.why_selected,
+      p.pick_slug,
+      p.design_slug,
+      p.source_status,
+      ...p.match_topics,
+      ...p.design_categories,
+    ]
       .filter(Boolean)
       .join(" ")
       .toLowerCase();
     return hay.includes(q);
   });
+
+  const selectClass = "rounded-full border border-line bg-surface px-4 py-2 text-sm text-ink";
 
   return (
     <section aria-labelledby="pages-heading" className="mx-auto w-full max-w-7xl px-5 pb-24 sm:px-8">
@@ -55,27 +78,43 @@ export function PagesBrowser({ pages }: { pages: DemoPage[] }) {
               </button>
             ))}
           </div>
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-4 lg:flex-row lg:flex-wrap lg:items-center lg:justify-between">
             <label className="relative block w-full lg:w-80">
               <span className="sr-only">Search demo pages</span>
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search page, topic, category"
+                placeholder="Search page, topic, category, source"
                 className="w-full rounded-full border border-line bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-muted"
               />
             </label>
-            <label className="flex items-center gap-3 text-sm text-muted">
+            <label className="flex items-center gap-2 text-sm text-muted">
               Page type
-              <select
-                value={pageType}
-                onChange={(e) => setPageType(e.target.value)}
-                className="rounded-full border border-line bg-surface px-4 py-2 text-ink"
-              >
+              <select value={pageType} onChange={(e) => setPageType(e.target.value)} className={selectClass}>
                 {pageTypes.map((t) => (
                   <option key={t} value={t}>
                     {t === "all" ? "All types" : t}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="flex items-center gap-2 text-sm text-muted">
+              Industry
+              <select value={category} onChange={(e) => setCategory(e.target.value)} className={selectClass}>
+                {categories.map((t) => (
+                  <option key={t} value={t}>
+                    {t === "all" ? "All industries" : t}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="flex items-center gap-2 text-sm text-muted">
+              Source
+              <select value={source} onChange={(e) => setSource(e.target.value)} className={selectClass}>
+                {sources.map((t) => (
+                  <option key={t} value={t}>
+                    {t === "all" ? "Any verification" : t}
                   </option>
                 ))}
               </select>
@@ -96,6 +135,8 @@ export function PagesBrowser({ pages }: { pages: DemoPage[] }) {
             onClick={() => {
               setTopic("all");
               setPageType("all");
+              setCategory("all");
+              setSource("all");
               setQuery("");
             }}
           >

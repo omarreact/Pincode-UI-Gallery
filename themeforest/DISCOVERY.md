@@ -121,8 +121,18 @@ Public rebuilds already aligned to project copy:
 - Mark missing official sites as unavailable
 - Treat view-source as inspection reference only
 
+## Status model (2026-12 update)
+
+Homepage cards no longer use `Pick.status` alone. See `themeforest/AUDIT.md`.
+
+- `Pick.status` = rebuild availability only
+- Card label = `deriveCardStatus()` from enrichment facets
+- All 100 picks have enrichment stubs; official sites stay unavailable until evidenced
+
 ## Remaining work
 
-- Continue enriching the other ~90 ThemeForest picks the same way
+- Continue **manual** official-site tracing beyond ThemeForest author profiles
+- Add more individual inner pages only when URLs are live and attributable
 - Optionally capture screenshots (self-hosted) once licensing allows
 - Mark picks `converted` only after original rebuilds land under `themeforest/<slug>/` or `public/d/`
+- Run `npm run validate:discovery:http` before large research merges

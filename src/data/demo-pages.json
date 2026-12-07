@@ -5,8 +5,14 @@
     "title": "Email Marketing",
     "url": "https://saaslandwp.com/demo/digital-marketing/email-marketing/",
     "page_type": "Landing Pages",
-    "design_categories": ["SaaS", "Landing Pages"],
-    "match_topics": ["Broker Solutions", "Trading Platforms"],
+    "design_categories": [
+      "SaaS",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Broker Solutions",
+      "Trading Platforms"
+    ],
     "why_selected": "Clear product hero, feature metrics, and pricing-plan blocks map well to explaining broker platform offerings and onboarding funnels.",
     "source_status": "verified-official-source",
     "stack_notes": "WordPress / Elementor demo. Public HTML/CSS/JS assets load from the live site; proprietary theme package is not free to redistribute.",
@@ -18,8 +24,15 @@
     "title": "CRM Software",
     "url": "https://saaslandwp.com/demo/crm-software/",
     "page_type": "Product Pages",
-    "design_categories": ["SaaS", "Fintech", "Product Pages"],
-    "match_topics": ["Forex CRM", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Fintech",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "Forex CRM",
+      "Broker Solutions"
+    ],
     "why_selected": "CRM feature tabs, comparison pricing, and product-module storytelling align with Forex CRM and broker operations tooling pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official DroitThemes demo on saaslandwp.com. Inspect public markup only; do not copy proprietary theme files.",
@@ -31,8 +44,14 @@
     "title": "CRM Platform",
     "url": "https://saaslandwp.com/demo/digital-marketing/crm-platform/",
     "page_type": "Product Pages",
-    "design_categories": ["SaaS", "Landing Pages"],
-    "match_topics": ["Forex CRM", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Forex CRM",
+      "Broker Solutions"
+    ],
     "why_selected": "Conversation and retention-focused CRM layout suits pages that explain broker CRM pipelines and client communication tools.",
     "source_status": "verified-official-source",
     "stack_notes": "Linked from saasland.droitlab.com demo gallery. Public assets only.",
@@ -44,8 +63,15 @@
     "title": "Payment Processing",
     "url": "https://saaslandwp.com/demo/payment-processing/",
     "page_type": "Product Pages",
-    "design_categories": ["Fintech", "Financial Services", "SaaS"],
-    "match_topics": ["Payment Automation", "Broker Solutions"],
+    "design_categories": [
+      "Fintech",
+      "Financial Services",
+      "SaaS"
+    ],
+    "match_topics": [
+      "Payment Automation",
+      "Broker Solutions"
+    ],
     "why_selected": "Payment-service hero, trust feature grid, and process storytelling match payment automation and broker payout flows.",
     "source_status": "verified-official-source",
     "stack_notes": "Current official gallery destination from saasland.droitlab.com. Older saaslandwp.net/payment-processing/ may still resolve as a legacy mirror.",
@@ -57,8 +83,16 @@
     "title": "Software (Dark)",
     "url": "https://saaslandwp.com/demo/software-dark/",
     "page_type": "Landing Pages",
-    "design_categories": ["SaaS", "Technology", "Landing Pages"],
-    "match_topics": ["Trading Platforms", "MT4 White Label", "MT5 White Label"],
+    "design_categories": [
+      "SaaS",
+      "Technology",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Trading Platforms",
+      "MT4 White Label",
+      "MT5 White Label"
+    ],
     "why_selected": "Dark SaaS product presentation with feature cards suits trading-platform and white-label product marketing pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official dark software demo from DroitThemes gallery.",
@@ -70,8 +104,14 @@
     "title": "Cloud Based SaaS",
     "url": "https://saaslandwp.com/demo/cloud/",
     "page_type": "Landing Pages",
-    "design_categories": ["SaaS", "Technology"],
-    "match_topics": ["Broker Solutions", "Trading Platforms"],
+    "design_categories": [
+      "SaaS",
+      "Technology"
+    ],
+    "match_topics": [
+      "Broker Solutions",
+      "Trading Platforms"
+    ],
     "why_selected": "Cloud SaaS structure works for turnkey brokerage infrastructure and hosted platform messaging.",
     "source_status": "verified-official-source",
     "stack_notes": "Official demo linked from saasland.droitlab.com.",
@@ -83,8 +123,15 @@
     "title": "ERP Solution",
     "url": "https://saaslandwp.com/demo/pos/erp-2/",
     "page_type": "Product Pages",
-    "design_categories": ["SaaS", "Corporate", "Product Pages"],
-    "match_topics": ["Forex CRM", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Corporate",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "Forex CRM",
+      "Broker Solutions"
+    ],
     "why_selected": "ERP/CRM nurture sections and setup-step patterns help structure multi-module broker stack pages (CRM, back office, operations).",
     "source_status": "verified-official-source",
     "stack_notes": "Official ERP demo from DroitThemes gallery.",
@@ -96,8 +143,15 @@
     "title": "Accounts & Billing",
     "url": "https://saaslandwp.com/demo/accounts-billing/",
     "page_type": "Pricing Pages",
-    "design_categories": ["SaaS", "Fintech", "Pricing Pages"],
-    "match_topics": ["Payment Automation", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Fintech",
+      "Pricing Pages"
+    ],
+    "match_topics": [
+      "Payment Automation",
+      "Broker Solutions"
+    ],
     "why_selected": "Accounts and billing presentation supports deposit, wallet, and billing-automation content for brokers.",
     "source_status": "verified-official-source",
     "stack_notes": "Official demo from saasland.droitlab.com gallery.",
@@ -109,8 +163,13 @@
     "title": "Theme Pricing (Official Site)",
     "url": "https://saasland.droitlab.com/pricing/",
     "page_type": "Pricing Pages",
-    "design_categories": ["SaaS", "Pricing Pages"],
-    "match_topics": ["Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Pricing Pages"
+    ],
+    "match_topics": [
+      "Broker Solutions"
+    ],
     "why_selected": "Clean plan comparison layout is a useful reference for packaging white-label tiers (MT4/MT5/CRM bundles).",
     "source_status": "verified-official-source",
     "stack_notes": "Official DroitThemes Saasland product site page.",
@@ -122,8 +181,15 @@
     "title": "Monst Homepage 1",
     "url": "https://wp.alithemes.com/html/monst/",
     "page_type": "Landing Pages",
-    "design_categories": ["SaaS", "Landing Pages", "Technology"],
-    "match_topics": ["Trading Platforms", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Landing Pages",
+      "Technology"
+    ],
+    "match_topics": [
+      "Trading Platforms",
+      "Broker Solutions"
+    ],
     "why_selected": "Tailwind SaaS landing with metrics, process steps and pricing cards is a strong base for platform product pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official AliThemes HTML demo. Public CSS/JS are inspectable; purchase required for licensed redistribution.",
@@ -135,8 +201,13 @@
     "title": "Monst Demo Gallery",
     "url": "https://wp.alithemes.com/html/monst/landing/",
     "page_type": "Inner Pages",
-    "design_categories": ["SaaS", "Landing Pages"],
-    "match_topics": ["Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Broker Solutions"
+    ],
     "why_selected": "Demo index lists services, pricing, about and contact variants useful when picking individual page patterns rather than a whole theme.",
     "source_status": "verified-official-source",
     "stack_notes": "Official AliThemes demo pack index.",
@@ -148,8 +219,15 @@
     "title": "Plax Fintech Home",
     "url": "https://html.bslthemes.com/plax-demo/",
     "page_type": "Landing Pages",
-    "design_categories": ["Fintech", "Financial Services", "Landing Pages"],
-    "match_topics": ["Payment Automation", "Broker Solutions"],
+    "design_categories": [
+      "Fintech",
+      "Financial Services",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Payment Automation",
+      "Broker Solutions"
+    ],
     "why_selected": "Fintech trust, rewards and transaction-speed storytelling maps to broker payment and client-money experience pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official bslthemes HTML demo host.",
@@ -161,8 +239,15 @@
     "title": "Plax Online Banking",
     "url": "https://html.bslthemes.com/plax-demo/home-5.html",
     "page_type": "Product Pages",
-    "design_categories": ["Fintech", "Financial Services", "Product Pages"],
-    "match_topics": ["Payment Automation", "Trading Platforms"],
+    "design_categories": [
+      "Fintech",
+      "Financial Services",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "Payment Automation",
+      "Trading Platforms"
+    ],
     "why_selected": "Online banking operations, payments and wallet-integration sections are close structural matches for broker client portals and payment automation explainers.",
     "source_status": "verified-official-source",
     "stack_notes": "Official bslthemes demo variant.",
@@ -174,8 +259,14 @@
     "title": "Plax Transfers Home",
     "url": "https://html.bslthemes.com/plax-demo/home-2.html",
     "page_type": "Landing Pages",
-    "design_categories": ["Fintech", "Landing Pages"],
-    "match_topics": ["Payment Automation", "Forex Liquidity"],
+    "design_categories": [
+      "Fintech",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Payment Automation",
+      "Forex Liquidity"
+    ],
     "why_selected": "Instant transfer and global-network messaging is useful inspiration for liquidity and payment-rail pages without forcing a trading terminal aesthetic.",
     "source_status": "verified-official-source",
     "stack_notes": "Official bslthemes demo variant.",
@@ -187,8 +278,15 @@
     "title": "Anaton Demo Index",
     "url": "https://validthemes.net/site-template/landing-page/anaton/",
     "page_type": "Landing Pages",
-    "design_categories": ["SaaS", "Technology", "Landing Pages"],
-    "match_topics": ["Trading Platforms", "Broker Solutions"],
+    "design_categories": [
+      "SaaS",
+      "Technology",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Trading Platforms",
+      "Broker Solutions"
+    ],
     "why_selected": "AI/SaaS demo index with software and SaaS marketing homes is useful for white-label platform marketing pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official validthemes demo launcher.",
@@ -200,8 +298,16 @@
     "title": "Finbank Banking Home (Author WP Demo)",
     "url": "https://fastwpdemo.com/newwp/finbank/",
     "page_type": "Landing Pages",
-    "design_categories": ["Financial Services", "Fintech", "Corporate"],
-    "match_topics": ["Broker Solutions", "Payment Automation", "Trading Platforms"],
+    "design_categories": [
+      "Financial Services",
+      "Fintech",
+      "Corporate"
+    ],
+    "match_topics": [
+      "Broker Solutions",
+      "Payment Automation",
+      "Trading Platforms"
+    ],
     "why_selected": "Banking services grid, FX rates block and FAQ patterns transfer cleanly to broker service catalogues and support content.",
     "source_status": "verified-live-demo",
     "stack_notes": "ThemeKalia WordPress sibling demo. HTML ThemeForest item is related but not identical; treat as verified author demo, not an HTML package dump.",
@@ -213,8 +319,16 @@
     "title": "Bullion Author Live Preview",
     "url": "https://preview.themeplace.pro/?g=48360329",
     "page_type": "Landing Pages",
-    "design_categories": ["Forex", "Financial Services", "Landing Pages"],
-    "match_topics": ["Forex White Label", "Broker Solutions", "Trading Platforms"],
+    "design_categories": [
+      "Forex",
+      "Financial Services",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Forex White Label",
+      "Broker Solutions",
+      "Trading Platforms"
+    ],
     "why_selected": "Forex broker homepage language and multi-page brokerage IA are direct references for white-label and broker solution marketing.",
     "source_status": "verified-live-demo",
     "stack_notes": "Author preview host (themeplace.pro), not ThemeForest iframe domain. No dedicated Bullion product website verified.",
@@ -226,8 +340,17 @@
     "title": "TradeBro Author Live Preview",
     "url": "https://preview.themeplace.pro/?g=60206093",
     "page_type": "Landing Pages",
-    "design_categories": ["Forex", "Fintech", "Landing Pages"],
-    "match_topics": ["Forex White Label", "MT4 White Label", "MT5 White Label", "Broker Solutions"],
+    "design_categories": [
+      "Forex",
+      "Fintech",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Forex White Label",
+      "MT4 White Label",
+      "MT5 White Label",
+      "Broker Solutions"
+    ],
     "why_selected": "Account-type and platform showcase patterns map to MT4/MT5 white-label and brokerage package pages.",
     "source_status": "verified-live-demo",
     "stack_notes": "ThemeKalia author preview host. Individual inner-page URLs depend on the preview iframe target and may change.",
@@ -239,8 +362,14 @@
     "title": "Fxtrade Author Live Preview",
     "url": "https://preview.themeplace.pro/?g=60230077",
     "page_type": "Landing Pages",
-    "design_categories": ["Forex", "Landing Pages"],
-    "match_topics": ["Forex White Label", "Trading Platforms"],
+    "design_categories": [
+      "Forex",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Forex White Label",
+      "Trading Platforms"
+    ],
     "why_selected": "Tailwind forex broker marketing layout is a practical reference when rebuilding broker homes in HTML + Tailwind.",
     "source_status": "verified-live-demo",
     "stack_notes": "Author preview host. Official standalone product site unavailable.",
@@ -252,8 +381,16 @@
     "title": "Tradexy Course Page (MT4 content)",
     "url": "https://pixelaxis.net/tradexy/courses/forex-trading-essentials/",
     "page_type": "Inner Pages",
-    "design_categories": ["Forex", "Education", "Inner Pages"],
-    "match_topics": ["MT4 White Label", "Trading Platforms", "Forex White Label"],
+    "design_categories": [
+      "Forex",
+      "Education",
+      "Inner Pages"
+    ],
+    "match_topics": [
+      "MT4 White Label",
+      "Trading Platforms",
+      "Forex White Label"
+    ],
     "why_selected": "Education/detail layout with MT4-oriented curriculum blocks is useful for platform and grey-label explainer inner pages.",
     "source_status": "verified-official-source",
     "stack_notes": "Official pixelaxis Tradexy demo content. Public page source is inspectable.",
@@ -266,8 +403,17 @@
     "title": "Kickgent Grey Label Home (Gallery Rebuild)",
     "url": "/d/kickgent/",
     "page_type": "Landing Pages",
-    "design_categories": ["Forex", "SaaS", "Landing Pages"],
-    "match_topics": ["Forex White Label", "MT4 White Label", "MT5 White Label", "Broker Solutions"],
+    "design_categories": [
+      "Forex",
+      "SaaS",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Forex White Label",
+      "MT4 White Label",
+      "MT5 White Label",
+      "Broker Solutions"
+    ],
     "why_selected": "In-repo original rebuild already targets MT4/MT5 grey label and broker solutions — strongest direct content match.",
     "source_status": "public-source-available",
     "stack_notes": "Original gallery asset under public/d/kickgent/. Not a ThemeForest download.",
@@ -280,8 +426,14 @@
     "title": "Kickgent MT4 Grey Label",
     "url": "/d/kickgent/mt4-grey-label/",
     "page_type": "Product Pages",
-    "design_categories": ["Forex", "Product Pages"],
-    "match_topics": ["MT4 White Label", "Forex White Label"],
+    "design_categories": [
+      "Forex",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "MT4 White Label",
+      "Forex White Label"
+    ],
     "why_selected": "Dedicated MT4 grey-label product page aligned to the stated project content.",
     "source_status": "public-source-available",
     "stack_notes": "Local public HTML in the repository.",
@@ -294,8 +446,14 @@
     "title": "Kickgent MT5 Grey Label",
     "url": "/d/kickgent/mt5-grey-label/",
     "page_type": "Product Pages",
-    "design_categories": ["Forex", "Product Pages"],
-    "match_topics": ["MT5 White Label", "Forex White Label"],
+    "design_categories": [
+      "Forex",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "MT5 White Label",
+      "Forex White Label"
+    ],
     "why_selected": "Dedicated MT5 grey-label product page for white-label platform content.",
     "source_status": "public-source-available",
     "stack_notes": "Local public HTML in the repository.",
@@ -308,8 +466,15 @@
     "title": "Kickgent Forex Broker CRM",
     "url": "/d/kickgent/forex-broker-crm/",
     "page_type": "Product Pages",
-    "design_categories": ["Forex", "SaaS", "Product Pages"],
-    "match_topics": ["Forex CRM", "Broker Solutions"],
+    "design_categories": [
+      "Forex",
+      "SaaS",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "Forex CRM",
+      "Broker Solutions"
+    ],
     "why_selected": "Direct Forex CRM product narrative for broker operations content.",
     "source_status": "public-source-available",
     "stack_notes": "Local public HTML in the repository.",
@@ -322,11 +487,57 @@
     "title": "Kickgent Forex Liquidity Bridge",
     "url": "/d/kickgent/forex-liquidity-bridge/",
     "page_type": "Product Pages",
-    "design_categories": ["Forex", "Product Pages"],
-    "match_topics": ["Forex Liquidity", "Broker Solutions"],
+    "design_categories": [
+      "Forex",
+      "Product Pages"
+    ],
+    "match_topics": [
+      "Forex Liquidity",
+      "Broker Solutions"
+    ],
     "why_selected": "Liquidity-bridge page matches Forex Liquidity content requirements.",
     "source_status": "public-source-available",
     "stack_notes": "Local public HTML in the repository.",
     "view_source": "/d/kickgent/forex-liquidity-bridge/"
+  },
+  {
+    "id": "crypterio-demo-index",
+    "pick_slug": "crypterio-wordpress",
+    "title": "Crypterio Demo Landing Index",
+    "url": "https://crypterio.stylemixthemes.com/landing/",
+    "page_type": "Landing Pages",
+    "design_categories": [
+      "Fintech",
+      "SaaS",
+      "Landing Pages"
+    ],
+    "match_topics": [
+      "Trading Platforms",
+      "Broker Solutions"
+    ],
+    "why_selected": "Crypto/ICO demo index is useful when selecting fintech product landing structures for trading platforms.",
+    "source_status": "verified-official-source",
+    "stack_notes": "Official StylemixThemes Crypterio demo index referenced from product documentation.",
+    "view_source": "view-source:https://crypterio.stylemixthemes.com/landing/"
+  },
+  {
+    "id": "bulkit-home",
+    "pick_slug": "bulkit-html",
+    "title": "Bulkit Demo Index",
+    "url": "https://bulkit.cssninja.io/",
+    "page_type": "Inner Pages",
+    "design_categories": [
+      "SaaS",
+      "Technology"
+    ],
+    "match_topics": [
+      "Broker Solutions",
+      "Payment Automation",
+      "Forex CRM"
+    ],
+    "why_selected": "Demo index lists CRM, payments, SaaS and pricing variants for page-level matching.",
+    "source_status": "verified-official-source",
+    "stack_notes": "Official cssninja Bulkit gallery.",
+    "view_source": "view-source:https://bulkit.cssninja.io/"
   }
 ]

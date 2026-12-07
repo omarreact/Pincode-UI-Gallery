@@ -78,12 +78,46 @@ test("every ThemeForest card links out safely and demo links match the data", as
 test("discovery routes render for enriched picks and matched pages", async ({ page }) => {
   await page.goto("/picks/saasland-wordpress/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Saasland");
+  await expect(page.getByTestId("discovery-status")).toHaveText("Official source verified");
   await expect(page.getByText("Verified Official Source").first()).toBeVisible();
   await page.goto("/pages/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Individual pages");
   await expect(page.getByTestId("demo-page-card").first()).toBeVisible();
   await page.goto("/pages/saasland-crm-software/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("CRM Software");
+});
+
+test("enriched cards never show Awaiting source when official source is verified", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("[data-filter=themeforest]").click();
+  const saasland = page.locator('[data-testid=pick-card]').filter({ hasText: "Saasland" });
+  await expect(saasland.getByTestId("discovery-status")).toHaveText("Official source verified");
+  await expect(saasland.getByTestId("discovery-status")).not.toHaveText("Awaiting source");
+});
+
+test("discovery status filter narrows ThemeForest cards", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("[data-discovery-filter=official-source-verified]").click();
+  const cards = page.getByTestId("pick-card");
+  await expect(cards.first()).toBeVisible();
+  const statuses = await page.getByTestId("discovery-status").allTextContents();
+  expect(statuses.length).toBeGreaterThan(0);
+  for (const s of statuses) expect(s).toBe("Official source verified");
+});
+
+test("every pick dossier and demo-page route responds", async ({ request }) => {
+  const enrichments = JSON.parse(readFileSync(new URL("../src/data/enrichments.json", import.meta.url), "utf8"));
+  const demoPages = JSON.parse(readFileSync(new URL("../src/data/demo-pages.json", import.meta.url), "utf8"));
+  expect(enrichments).toHaveLength(100);
+  expect(picks).toHaveLength(100);
+  for (const p of picks) {
+    const res = await request.get(`/picks/${p.slug}/`);
+    expect(res.status(), p.slug).toBe(200);
+  }
+  for (const d of demoPages) {
+    const res = await request.get(`/pages/${d.id}/`);
+    expect(res.status(), d.id).toBe(200);
+  }
 });
 
 test("all 11 static designs open at their final URL with assets", async ({ page, request }) => {

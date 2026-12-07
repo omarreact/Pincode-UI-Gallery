@@ -5,6 +5,7 @@ A Next.js gallery of homepage layouts for client websites — plus a ThemeForest
 - **11 finished designs** (5 original directions, 6 reference editions). Each is a standalone static site served at `/d/<slug>/` and previewed at `/designs/<slug>/`.
 - **100 ThemeForest picks**: listings, previews, and dossiers at `/picks/<slug>/`. See [`themeforest/README.md`](themeforest/README.md).
 - **Matched demo pages** at `/pages/`: verified official demos and in-repo rebuilds filtered by Forex CRM, white label, liquidity, payments, and related topics. Research notes in [`themeforest/DISCOVERY.md`](themeforest/DISCOVERY.md).
+- **Discovery status** on ThemeForest cards is derived from enrichments (official site / author demo / ThemeForest listing / rebuild), not only `Pick.status`. See [`themeforest/AUDIT.md`](themeforest/AUDIT.md).
 - **An original starter page** at `/starter/` that keeps its copy in `content.json`.
 
 ## Commands

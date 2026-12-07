@@ -30,5 +30,7 @@ Dossiers: `/picks/<slug>/`. Matched pages: `/pages/`.
 
 - `npm run validate:picks` checks the catalogue: 100 entries, unique slugs and URLs, and demo links that match each listing.
 - `npm run validate:discovery` checks enrichments and demo-page records against the picks catalogue.
+- `npm run validate:discovery:http` probes HTTPS reachability/redirects into `tools/discovery-http-report.json` (does not prove authorship).
+- `npm run seed:enrichments` fills baseline enrichment stubs for any new picks without inventing official sites.
 - `npm run check:originality` scans our own pages for obvious leakage such as ThemeForest or Envato hosts, hosts outside `tools/allowed-hosts.json`, and vendor banners in minified scripts. It cannot prove a page is original.
 - `npm run test:e2e` runs the browser tests against a production build.
