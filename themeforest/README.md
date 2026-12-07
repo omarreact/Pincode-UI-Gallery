@@ -16,8 +16,19 @@ Nothing in this repository is copied from ThemeForest: no images, screenshots, c
 
 Either way, keep the copy in a `content.json` file separate from the markup, as the starter in `public/starter/` does. That makes it simple to move the layout to WordPress, Next.js, Laravel or any other stack.
 
+## Discovery layer
+
+Official-site research and selected demo pages live in:
+
+- `src/data/enrichments.json` — author/official URLs and verification
+- `src/data/demo-pages.json` — individual pages matched to project topics
+- [`DISCOVERY.md`](DISCOVERY.md) — research report and ranking
+
+Dossiers: `/picks/<slug>/`. Matched pages: `/pages/`.
+
 ## Checks
 
 - `npm run validate:picks` checks the catalogue: 100 entries, unique slugs and URLs, and demo links that match each listing.
+- `npm run validate:discovery` checks enrichments and demo-page records against the picks catalogue.
 - `npm run check:originality` scans our own pages for obvious leakage such as ThemeForest or Envato hosts, hosts outside `tools/allowed-hosts.json`, and vendor banners in minified scripts. It cannot prove a page is original.
 - `npm run test:e2e` runs the browser tests against a production build.

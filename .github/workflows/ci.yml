@@ -17,6 +17,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate:picks
+      - run: npm run validate:discovery
       - run: npm run check:originality
       - run: npm run lint
       - run: npm run typecheck

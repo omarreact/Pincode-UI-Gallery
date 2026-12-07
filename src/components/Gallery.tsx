@@ -104,15 +104,13 @@ function PickCard({ p, index }: { p: Pick; index: number }) {
           ))}
         </ul>
       </div>
-      <div className={`grid border-t border-line text-sm font-medium ${p.author_demo ? "grid-cols-3" : "grid-cols-2"}`}>
-        <a href={p.demo} {...ext} className="px-4 py-3.5 text-accent hover:bg-surface-2">
-          Live demo <span aria-hidden="true">↗</span>
+      <div className="grid grid-cols-3 border-t border-line text-sm font-medium">
+        <Link href={`/picks/${p.slug}/`} className="px-4 py-3.5 text-accent hover:bg-surface-2">
+          Dossier
+        </Link>
+        <a href={p.author_demo || p.demo} {...ext} className="border-l border-line px-4 py-3.5 hover:bg-surface-2">
+          {p.author_demo ? "Author demo" : "Live demo"} <span aria-hidden="true">↗</span>
         </a>
-        {p.author_demo ? (
-          <a href={p.author_demo} {...ext} className="border-l border-line px-4 py-3.5 hover:bg-surface-2">
-            Author demo <span aria-hidden="true">↗</span>
-          </a>
-        ) : null}
         <a href={p.url} {...ext} className="border-l border-line px-4 py-3.5 hover:bg-surface-2">
           ThemeForest <span aria-hidden="true">↗</span>
         </a>
