@@ -67,15 +67,37 @@ export default async function PickDetailPage({ params }: { params: Promise<{ slu
               <h1 className="mt-2 text-4xl font-semibold tracking-tight">{pick.name}</h1>
             </div>
             <span
+              data-testid="discovery-status"
               className="rounded-full px-3 py-1 text-xs font-medium text-black"
               style={{ background: `hsl(${hue} 70% 55%)` }}
             >
-              {pick.status === "converted" ? "Converted" : "Awaiting source"}
+              {pick.cardStatusLabel}
             </span>
           </div>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">
             {enrichment?.description || pick.note || `${pick.category} home page layout by ${pick.author}.`}
           </p>
+          <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div>
+              <dt className="text-xs text-muted">ThemeForest product</dt>
+              <dd className="mt-1 text-sm font-medium">{pick.facets.themeforestProduct}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-muted">Official author site</dt>
+              <dd className="mt-1 text-sm font-medium">{pick.facets.officialAuthorSite}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-muted">Author demo</dt>
+              <dd className="mt-1 text-sm font-medium">{pick.facets.authorDemo}</dd>
+            </div>
+            <div>
+              <dt className="text-xs text-muted">Inner pages / rebuild</dt>
+              <dd className="mt-1 text-sm font-medium">
+                {pick.facets.innerPagesDiscovered} pages ·{" "}
+                {pick.facets.rebuildAvailable ? "rebuild ready" : "rebuild awaiting"}
+              </dd>
+            </div>
+          </dl>
         </div>
       </header>
 

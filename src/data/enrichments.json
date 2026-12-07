@@ -1,25 +1,1765 @@
 [
   {
-    "slug": "saasland-wordpress",
-    "description": "Multipurpose SaaS, startup, agency and IT WordPress theme by DroitThemes with 60+ home demos and extensive inner pages.",
+    "slug": "bullion-html",
+    "description": "Forex broker and trading HTML template by ThemeKalia with multiple homepage layouts for brokerage and finance firms.",
     "features": [
-      "60+ home demos",
-      "Elementor page builder",
-      "WooCommerce",
-      "WPML / RTL",
-      "One-click demo import",
-      "450+ Elementor blocks"
+      "3 homepage demos",
+      "30+ HTML pages",
+      "Bootstrap",
+      "Broker / markets / accounts patterns"
     ],
-    "technologies": ["WordPress", "Elementor", "PHP"],
-    "official_site": "https://saasland.droitlab.com/",
-    "documentation": "https://saasland.droitlab.com/support/",
-    "demo_gallery": "https://saasland.droitlab.com/demo-page/",
-    "author_site": "https://droitthemes.com/",
+    "technologies": [
+      "HTML",
+      "Bootstrap",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=48360329",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No standalone Bullion product website found. Author live demo is hosted on ThemeKalia's preview.themeplace.pro host (not ThemeForest iframe domain).",
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bullion-forex-broker-trading-html-template/48360329",
+      "themeforest_preview": "https://preview.themeforest.net/item/bullion-forex-broker-trading-html-template/full_screen_preview/48360329",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "https://preview.themeplace.pro/?g=48360329",
+      "notes": "No standalone Bullion product website found. Author live demo is hosted on ThemeKalia's preview.themeplace.pro host (not ThemeForest iframe domain)."
+    },
+    "review": {
+      "method": "mixed",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "bullion-wordpress",
+    "description": "Bullion (WordPress) by ThemeKalia in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeKalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/billion-forex-broker-wordpress-theme/45730978",
+      "themeforest_preview": "https://preview.themeforest.net/item/billion-forex-broker-wordpress-theme/full_screen_preview/45730978",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tradebro-html",
+    "description": "Forex broker HTML template by ThemeKalia covering brokerage, accounts, markets and trading platform storytelling.",
+    "features": [
+      "4 homepage demos",
+      "34+ HTML files",
+      "Bootstrap 5",
+      "Account-type and market pages"
+    ],
+    "technologies": [
+      "HTML",
+      "Bootstrap 5",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=60206093",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No dedicated TradeBro product website found beyond ThemeKalia author preview hosting.",
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradebro-forex-broker-trading-html-template/60206093",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradebro-forex-broker-trading-html-template/full_screen_preview/60206093",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "https://preview.themeplace.pro/?g=60206093",
+      "notes": "No dedicated TradeBro product website found beyond ThemeKalia author preview hosting."
+    },
+    "review": {
+      "method": "mixed",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "tradebro-wordpress",
+    "description": "TradeBro (WordPress) by ThemeKalia in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeKalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradebro-forex-broker-trading-wordpress-theme/58497389",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradebro-forex-broker-trading-wordpress-theme/full_screen_preview/58497389",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fortradex-html",
+    "description": "Forex broker HTML template by TonaTheme with account-type storytelling and Bootstrap 5 layouts.",
+    "features": [
+      "Bootstrap 5",
+      "Account type sections",
+      "Trading instruments blocks",
+      "Responsive broker marketing"
+    ],
+    "technologies": [
+      "HTML",
+      "Bootstrap 5",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/TonaTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fortradex-forex-broker-trading-html-template/55823140",
+      "themeforest_preview": "https://preview.themeforest.net/item/fortradex-forex-broker-trading-html-template/full_screen_preview/55823140",
+      "themeforest_author_profile": "https://themeforest.net/user/TonaTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Previously indexed author HTML host azim.hostlin.com/Fortradex now redirects to suspendedpage.cgi. Official product site still unavailable; ThemeForest listing remains verified."
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:12:28.574Z"
+    },
+    "notes": "Author demo host suspended as of verification pass. Not inventing a replacement URL."
+  },
+  {
+    "slug": "fortradex-wordpress",
+    "description": "ForTradex (WordPress) by TonaTheme in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/TonaTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fortradex-forex-broker-trading-wordpress-theme/54350505",
+      "themeforest_preview": "https://preview.themeforest.net/item/fortradex-forex-broker-trading-wordpress-theme/full_screen_preview/54350505",
+      "themeforest_author_profile": "https://themeforest.net/user/TonaTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "forexy-html",
+    "description": "Forexy (HTML) by KodeSolution in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/KodeSolution",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/forexy-forex-broker-trading-html-template/61764279",
+      "themeforest_preview": "https://preview.themeforest.net/item/forexy-forex-broker-trading-html-template/full_screen_preview/61764279",
+      "themeforest_author_profile": "https://themeforest.net/user/KodeSolution",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bullport-wordpress",
+    "description": "Elementor",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeKalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bullport-forex-broker-trading-wordpress-theme/60841521",
+      "themeforest_preview": "https://preview.themeforest.net/item/bullport-forex-broker-trading-wordpress-theme/full_screen_preview/60841521",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tradly-wordpress",
+    "description": "Elementor, Bootstrap 5",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/pixelaxis",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradly-forex-stock-broker-wordpress-theme/58202087",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradly-forex-stock-broker-wordpress-theme/full_screen_preview/58202087",
+      "themeforest_author_profile": "https://themeforest.net/user/pixelaxis",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "finantics-html",
+    "description": "Finantics (HTML) by tempticspro in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/tempticspro",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/finantics-finance-company-forex-broker-html-template/60231246",
+      "themeforest_preview": "https://preview.themeforest.net/item/finantics-finance-company-forex-broker-html-template/full_screen_preview/60231246",
+      "themeforest_author_profile": "https://themeforest.net/user/tempticspro",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fxtrade-html",
+    "description": "Forex broker Tailwind CSS HTML template by template_path for brokerage and trading marketing sites.",
+    "features": [
+      "2 homepage demos",
+      "Tailwind CSS",
+      "Broker marketing sections"
+    ],
+    "technologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=60230077",
+    "author_site": "https://themeforest.net/user/template_path",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No independent Fxtrade product website verified. Author demo uses themeplace preview host.",
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fxtrade-forex-broker-trading-html-template/60230077",
+      "themeforest_preview": "https://preview.themeforest.net/item/fxtrade-forex-broker-trading-html-template/full_screen_preview/60230077",
+      "themeforest_author_profile": "https://themeforest.net/user/template_path",
+      "official_site_evidence": "",
+      "demo_evidence": "https://preview.themeplace.pro/?g=60230077",
+      "notes": "No independent Fxtrade product website verified. Author demo uses themeplace preview host."
+    },
+    "review": {
+      "method": "mixed",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "monee-html",
+    "description": "Monee (HTML) by Indonez in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Indonez",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/monee-forex-and-stock-broker-html-template/25735942",
+      "themeforest_preview": "https://preview.themeforest.net/item/monee-forex-and-stock-broker-html-template/full_screen_preview/25735942",
+      "themeforest_author_profile": "https://themeforest.net/user/Indonez",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tradexy-html",
+    "description": "Forex and stock broker review / comparison affiliate HTML template by pixelaxis.",
+    "features": [
+      "Broker review and comparison layouts",
+      "ApexCharts",
+      "Swiper / GSAP",
+      "Affiliate CTA patterns"
+    ],
+    "technologies": [
+      "HTML",
+      "Bootstrap 5",
+      "SCSS",
+      "JavaScript"
+    ],
+    "official_site": "https://pixelaxis.net/marketplace/tradexy-forex-stock-broker-review-comparison-affiliate-html-template",
+    "documentation": "",
+    "demo_gallery": "https://pixelaxis.net/tradexy/",
+    "author_site": "https://pixelaxis.net/",
     "verification": {
       "themeforest": "verified",
       "live_demo": "verified",
       "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradexy-forex-stock-broker-review-comparison-affiliate-html-template/57264493",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradexy-forex-stock-broker-review-comparison-affiliate-html-template/full_screen_preview/57264493",
+      "themeforest_author_profile": "https://themeforest.net/user/pixelaxis",
+      "official_site_evidence": "pixelaxis.net marketplace + Tradexy demo content under pixelaxis.net/tradexy/.",
+      "demo_evidence": "https://pixelaxis.net/tradexy/",
+      "notes": ""
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:11:46.151Z"
     }
+  },
+  {
+    "slug": "tradez-html",
+    "description": "Bootstrap 5, custom banner slider",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/UIAXIS",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradez-forex-and-stock-broker-html-template/49443450",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradez-forex-and-stock-broker-html-template/full_screen_preview/49443450",
+      "themeforest_author_profile": "https://themeforest.net/user/UIAXIS",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tradez-wordpress",
+    "description": "Tradez (WordPress) by UIAXIS in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/UIAXIS",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tradez-forex-and-stock-broker-wordpress-theme/50865750",
+      "themeforest_preview": "https://preview.themeforest.net/item/tradez-forex-and-stock-broker-wordpress-theme/full_screen_preview/50865750",
+      "themeforest_author_profile": "https://themeforest.net/user/UIAXIS",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "xtrady-html",
+    "description": "Swiper sliders",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/TwingDesign",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/xtrady-forex-stock-broker-trading-investments-html-template/59270605",
+      "themeforest_preview": "https://preview.themeforest.net/item/xtrady-forex-stock-broker-trading-investments-html-template/full_screen_preview/59270605",
+      "themeforest_author_profile": "https://themeforest.net/user/TwingDesign",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "wave-html",
+    "description": "Finance and investment",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Indonez",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/wave-finance-and-investment-html-template/27458147",
+      "themeforest_preview": "https://preview.themeforest.net/item/wave-finance-and-investment-html-template/full_screen_preview/27458147",
+      "themeforest_author_profile": "https://themeforest.net/user/Indonez",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bitrader-html",
+    "description": "Bitrader (HTML) by TheTork in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/TheTork",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bitrader-crypto-stock-and-forex-trading-business-html-template/46797983",
+      "themeforest_preview": "https://preview.themeforest.net/item/bitrader-crypto-stock-and-forex-trading-business-html-template/full_screen_preview/46797983",
+      "themeforest_author_profile": "https://themeforest.net/user/TheTork",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "digitrader-html",
+    "description": "Landing page",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/SemoThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/digitrader-crypto-stock-and-forex-trading-business-landingpage-template/47731949",
+      "themeforest_preview": "https://preview.themeforest.net/item/digitrader-crypto-stock-and-forex-trading-business-landingpage-template/full_screen_preview/47731949",
+      "themeforest_author_profile": "https://themeforest.net/user/SemoThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fxvibe-prop-firm-html",
+    "description": "FXvibe Prop Firm (HTML) by ThemeKalia in Forex & Trading. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeKalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fxvibe-forex-prop-firm-html-template/59234402",
+      "themeforest_preview": "https://preview.themeforest.net/item/fxvibe-forex-prop-firm-html-template/full_screen_preview/59234402",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "signalaix-dashboard",
+    "description": "Trading signals dashboard",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/UIAXIS",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/signalaix-ai-forex-crypto-trading-signals-dashboard-html-template/63852795",
+      "themeforest_preview": "https://preview.themeforest.net/item/signalaix-ai-forex-crypto-trading-signals-dashboard-html-template/full_screen_preview/63852795",
+      "themeforest_author_profile": "https://themeforest.net/user/UIAXIS",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "forexio-dashboard",
+    "description": "Forex admin",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Mannat-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/forexio-forex-admin-dashboard-template/62630173",
+      "themeforest_preview": "https://preview.themeforest.net/item/forexio-forex-admin-dashboard-template/full_screen_preview/62630173",
+      "themeforest_author_profile": "https://themeforest.net/user/Mannat-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "finbank-html",
+    "description": "Banking and finance HTML template by ThemeKalia for loans, cards, brokerage and financial services sites.",
+    "features": [
+      "Multiple homepage demos",
+      "Banking service cards",
+      "FX rates and FAQ patterns",
+      "Bootstrap-based layout"
+    ],
+    "technologies": [
+      "HTML",
+      "Bootstrap",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://fastwpdemo.com/newwp/finbank/",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "Dedicated Finbank product microsite was not found. Verified author demo is the ThemeKalia WordPress sibling demo on fastwpdemo.com; ThemeForest preview remains the primary listing preview.",
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/finbank-banking-and-finance-html-template/39650937",
+      "themeforest_preview": "https://preview.themeforest.net/item/finbank-banking-and-finance-html-template/full_screen_preview/39650937",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "https://fastwpdemo.com/newwp/finbank/",
+      "notes": "Dedicated Finbank product microsite was not found. Verified author demo is the ThemeKalia WordPress sibling demo on fastwpdemo.com; ThemeForest preview remains the primary listing preview."
+    },
+    "review": {
+      "method": "mixed",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "elitebank-html",
+    "description": "Elitebank (HTML) by ThemeKalia in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeKalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/elitebank-banking-and-finance-html-template/65607282",
+      "themeforest_preview": "https://preview.themeforest.net/item/elitebank-banking-and-finance-html-template/full_screen_preview/65607282",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeKalia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "finbest-html",
+    "description": "Finbest (HTML) by AQLOVA in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/AQLOVA",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/finbest-banking-and-finance-html-template/46682487",
+      "themeforest_preview": "https://preview.themeforest.net/item/finbest-banking-and-finance-html-template/full_screen_preview/46682487",
+      "themeforest_author_profile": "https://themeforest.net/user/AQLOVA",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "metrobank-html",
+    "description": "Metrobank (HTML) by TonaTheme in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/TonaTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/metrobank-banking-and-finance-html-template/48332065",
+      "themeforest_preview": "https://preview.themeforest.net/item/metrobank-banking-and-finance-html-template/full_screen_preview/48332065",
+      "themeforest_author_profile": "https://themeforest.net/user/TonaTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "finflow-wordpress",
+    "description": "FinFlow (WordPress) by UiCore in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/UiCore",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/finflow-banking-finance-fintech-wordpress-theme/44587871",
+      "themeforest_preview": "https://preview.themeforest.net/item/finflow-banking-finance-fintech-wordpress-theme/full_screen_preview/44587871",
+      "themeforest_author_profile": "https://themeforest.net/user/UiCore",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "execoore-html",
+    "description": "Execoore (HTML) by Schiocco in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Schiocco",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/execoore-tech-and-fintech-template/23901564",
+      "themeforest_preview": "https://preview.themeforest.net/item/execoore-tech-and-fintech-template/full_screen_preview/23901564",
+      "themeforest_author_profile": "https://themeforest.net/user/Schiocco",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "finpoan-wordpress",
+    "description": "FinPoan (WordPress) by Opal_WP in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Opal_WP",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/finpoan-fintech-banking-and-finance-wordpress-theme/53265487",
+      "themeforest_preview": "https://preview.themeforest.net/item/finpoan-fintech-banking-and-finance-wordpress-theme/full_screen_preview/53265487",
+      "themeforest_author_profile": "https://themeforest.net/user/Opal_WP",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fintech-startup-wordpress",
+    "description": "Fintech Startup (WordPress) by commercegurus in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/commercegurus",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fintech-startup-wordpress-theme/15688266",
+      "themeforest_preview": "https://preview.themeforest.net/item/fintech-startup-wordpress-theme/full_screen_preview/15688266",
+      "themeforest_author_profile": "https://themeforest.net/user/commercegurus",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "plax-html",
+    "description": "Finance and fintech HTML template by bslthemes for digital banking, payments, wallets and financial SaaS marketing sites.",
+    "features": [
+      "Multiple fintech homepage variants",
+      "Payment and transfer storytelling sections",
+      "Security and rewards modules",
+      "FAQ and CTA patterns"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "https://bslthemes.com/product/plax-banking-finance-fintech-wordpress-theme/",
+    "documentation": "",
+    "demo_gallery": "https://html.bslthemes.com/plax-demo/",
+    "author_site": "https://bslthemes.com/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/plax-finance-fintech-startup-html-template/52942901",
+      "themeforest_preview": "https://preview.themeforest.net/item/plax-finance-fintech-startup-html-template/full_screen_preview/52942901",
+      "themeforest_author_profile": "https://themeforest.net/user/bslthemes",
+      "official_site_evidence": "bslthemes product page and html.bslthemes.com/plax-demo author HTML host.",
+      "demo_evidence": "https://html.bslthemes.com/plax-demo/",
+      "notes": ""
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "fintok-wordpress",
+    "description": "Fintok (WordPress) by Bravis-Themes in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Bravis-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fintok-banking-finance-fintech-wordpress-theme/58529499",
+      "themeforest_preview": "https://preview.themeforest.net/item/fintok-banking-finance-fintech-wordpress-theme/full_screen_preview/58529499",
+      "themeforest_author_profile": "https://themeforest.net/user/Bravis-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "izpay-elementor-kit",
+    "description": "Mobile app and fintech startup",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/jegtheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/izpay-mobile-app-fintech-startup-elementor-template-kit/30074905",
+      "themeforest_preview": "https://preview.themeforest.net/item/izpay-mobile-app-fintech-startup-elementor-template-kit/full_screen_preview/30074905",
+      "themeforest_author_profile": "https://themeforest.net/user/jegtheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fintech-business-consulting-html",
+    "description": "Fintech Business Consulting (HTML) by AwaikenThemes in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/AwaikenThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fintech-business-consulting-html-template/56380031",
+      "themeforest_preview": "https://preview.themeforest.net/item/fintech-business-consulting-html-template/full_screen_preview/56380031",
+      "themeforest_author_profile": "https://themeforest.net/user/AwaikenThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "synox-html",
+    "description": "Synox (HTML) by XpressBuddy in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/XpressBuddy",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/synox-banking-finance-fintech-html-template/53988764",
+      "themeforest_preview": "https://preview.themeforest.net/item/synox-banking-finance-fintech-html-template/full_screen_preview/53988764",
+      "themeforest_author_profile": "https://themeforest.net/user/XpressBuddy",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tryo-wordpress",
+    "description": "Money transfer, currency exchange",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/EnvyTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tryo-banking-payment-wordpress-theme/25014916",
+      "themeforest_preview": "https://preview.themeforest.net/item/tryo-banking-payment-wordpress-theme/full_screen_preview/25014916",
+      "themeforest_author_profile": "https://themeforest.net/user/EnvyTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fincatch-html",
+    "description": "Fincatch (HTML) by ITcroc in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ITcroc",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fincatch-banking-finance-and-fintech-html-template/50438426",
+      "themeforest_preview": "https://preview.themeforest.net/item/fincatch-banking-finance-and-fintech-html-template/full_screen_preview/50438426",
+      "themeforest_author_profile": "https://themeforest.net/user/ITcroc",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "falix-wordpress",
+    "description": "Falix (WordPress) by EnvyTheme in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/EnvyTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/falix-fintech-banking-finance-wordpress-theme/59626203",
+      "themeforest_preview": "https://preview.themeforest.net/item/falix-fintech-banking-finance-wordpress-theme/full_screen_preview/59626203",
+      "themeforest_author_profile": "https://themeforest.net/user/EnvyTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "paypath-html",
+    "description": "Fintech payment-gateway style HTML template by Evonicmedia for online payment products.",
+    "features": [
+      "Payment gateway marketing layout",
+      "HTML5 template"
+    ],
+    "technologies": [
+      "HTML",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/evonicmedia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "Official author product website for PayPath was not verified beyond ThemeForest listing and preview.",
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/paypath-finetech-online-payment-gateway-html5-template/48254498",
+      "themeforest_preview": "https://preview.themeforest.net/item/paypath-finetech-online-payment-gateway-html5-template/full_screen_preview/48254498",
+      "themeforest_author_profile": "https://themeforest.net/user/Evonicmedia",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Official author product website for PayPath was not verified beyond ThemeForest listing and preview."
+    },
+    "review": {
+      "method": "mixed",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    }
+  },
+  {
+    "slug": "beja-wordpress",
+    "description": "Elementor",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/EnvyTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/beja-banking-finance-fintech-wordpress-theme/49298378",
+      "themeforest_preview": "https://preview.themeforest.net/item/beja-banking-finance-fintech-wordpress-theme/full_screen_preview/49298378",
+      "themeforest_author_profile": "https://themeforest.net/user/EnvyTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bankio-wordpress",
+    "description": "Bankio (WordPress) by pixelaxis in Banking & Fintech. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/pixelaxis",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bankio-banking-finance-fintech-wordpress-theme/50208360",
+      "themeforest_preview": "https://preview.themeforest.net/item/bankio-banking-finance-fintech-wordpress-theme/full_screen_preview/50208360",
+      "themeforest_author_profile": "https://themeforest.net/user/pixelaxis",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "fintrix-dashboard",
+    "description": "Fintech admin dashboard",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/pixelaxis",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/fintrix-fintech-admin-dashboard-html-template/61127955",
+      "themeforest_preview": "https://preview.themeforest.net/item/fintrix-fintech-admin-dashboard-html-template/full_screen_preview/61127955",
+      "themeforest_author_profile": "https://themeforest.net/user/pixelaxis",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "crypterio-wordpress",
+    "description": "Cryptocurrency / ICO / NFT WordPress theme by StylemixThemes with multiple industry demos.",
+    "features": [
+      "ICO landing demos",
+      "NFT layouts",
+      "One-click demo import",
+      "Exchange widgets"
+    ],
+    "technologies": [
+      "WordPress",
+      "PHP"
+    ],
+    "official_site": "https://stylemixthemes.com/",
+    "documentation": "https://docs.stylemixthemes.com/crypterio-theme-documentation",
+    "demo_gallery": "https://crypterio.stylemixthemes.com/landing/",
+    "author_site": "https://themeforest.net/user/StylemixThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/crypterio-bitcoin-and-cryptocurrency-wordpress-theme/21274387",
+      "themeforest_preview": "https://preview.themeforest.net/item/crypterio-bitcoin-and-cryptocurrency-wordpress-theme/full_screen_preview/21274387",
+      "themeforest_author_profile": "https://themeforest.net/user/StylemixThemes",
+      "official_site_evidence": "StylemixThemes corporate site and docs.stylemixthemes.com Crypterio documentation reference crypterio.stylemixthemes.com demos.",
+      "demo_evidence": "Documented demo index at crypterio.stylemixthemes.com/landing/",
+      "notes": "Official site uses http for some demo URLs as published by Stylemix; store https ThemeForest links separately."
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:12:06.728Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "level-wordpress",
+    "description": "Financial technology and crypto",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/UiCore",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/level-financial-technology-crypto-wordpress-theme/35655188",
+      "themeforest_preview": "https://preview.themeforest.net/item/level-financial-technology-crypto-wordpress-theme/full_screen_preview/35655188",
+      "themeforest_author_profile": "https://themeforest.net/user/UiCore",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bayya-html",
+    "description": "Bayya (HTML) by celtano in Crypto. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/celtano",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bayya-bitcoin-crypto-currency-template/21538402",
+      "themeforest_preview": "https://preview.themeforest.net/item/bayya-bitcoin-crypto-currency-template/full_screen_preview/21538402",
+      "themeforest_author_profile": "https://themeforest.net/user/celtano",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "cryptcon-html",
+    "description": "ICO",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/FastThemesDesign",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/cryptcon-ico-bitcoin-and-crypto-currency-html-template/29260374",
+      "themeforest_preview": "https://preview.themeforest.net/item/cryptcon-ico-bitcoin-and-crypto-currency-html-template/full_screen_preview/29260374",
+      "themeforest_author_profile": "https://themeforest.net/user/FastThemesDesign",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "cryptico-wordpress",
+    "description": "ICO landing",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/OceanThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/icos-bitcoin-and-cryptocurrency-wordpress-theme/21626006",
+      "themeforest_preview": "https://preview.themeforest.net/item/icos-bitcoin-and-cryptocurrency-wordpress-theme/full_screen_preview/21626006",
+      "themeforest_author_profile": "https://themeforest.net/user/OceanThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "rockie-html",
+    "description": "Crypto exchange",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/themesflat",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/rockie-crypto-exchange-html-template/38524257",
+      "themeforest_preview": "https://preview.themeforest.net/item/rockie-crypto-exchange-html-template/full_screen_preview/38524257",
+      "themeforest_author_profile": "https://themeforest.net/user/themesflat",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "smartmine-html",
+    "description": "Crypto mining",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/DmitryVolkov",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/smartmine-crypto-mining-html-template/21410546",
+      "themeforest_preview": "https://preview.themeforest.net/item/smartmine-crypto-mining-html-template/full_screen_preview/21410546",
+      "themeforest_author_profile": "https://themeforest.net/user/DmitryVolkov",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bitinvest-html",
+    "description": "Bitinvest (HTML) by thewebmax in Crypto. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/thewebmax",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bitcoin-crypto-currency-html-template/21377192",
+      "themeforest_preview": "https://preview.themeforest.net/item/bitcoin-crypto-currency-html-template/full_screen_preview/21377192",
+      "themeforest_author_profile": "https://themeforest.net/user/thewebmax",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "businext-wordpress",
+    "description": "Business, finance and crypto",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeMove",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/businext-supreme-businesses-and-financial-institutions-wordpress-theme/21535442",
+      "themeforest_preview": "https://preview.themeforest.net/item/businext-supreme-businesses-and-financial-institutions-wordpress-theme/full_screen_preview/21535442",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeMove",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "toka-wordpress",
+    "description": "NFT and crypto",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Duck-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/toka-nft-crypto-wordpress-theme/37099889",
+      "themeforest_preview": "https://preview.themeforest.net/item/toka-nft-crypto-wordpress-theme/full_screen_preview/37099889",
+      "themeforest_author_profile": "https://themeforest.net/user/Duck-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bulkit-html",
+    "description": "SaaS and startup HTML kit by cssninjaStudio with 160+ demos including CRM and payment landings.",
+    "features": [
+      "160+ demos",
+      "Bulma CSS",
+      "CRM landing variants",
+      "SaaS pricing patterns"
+    ],
+    "technologies": [
+      "HTML",
+      "Bulma",
+      "Sass",
+      "JavaScript"
+    ],
+    "official_site": "https://bulkit.cssninja.io/",
+    "documentation": "",
+    "demo_gallery": "https://bulkit.cssninja.io/",
+    "author_site": "https://themeforest.net/user/cssninjaStudio",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bulkit-agency-startup-and-saas-template/21278677",
+      "themeforest_preview": "https://preview.themeforest.net/item/bulkit-agency-startup-and-saas-template/full_screen_preview/21278677",
+      "themeforest_author_profile": "https://themeforest.net/user/cssninjaStudio",
+      "official_site_evidence": "cssninja.io Bulkit product site linked from ThemeForest author cssninjaStudio and GitHub homepage field.",
+      "demo_evidence": "Official demo index at bulkit.cssninja.io with CRM and SaaS kits.",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:12:06.728Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "lateral-html",
+    "description": "Lateral (HTML) by VegaThemes in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/VegaThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/lateral-creative-saas-landing-page-template/22061014",
+      "themeforest_preview": "https://preview.themeforest.net/item/lateral-creative-saas-landing-page-template/full_screen_preview/22061014",
+      "themeforest_author_profile": "https://themeforest.net/user/VegaThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "nexux-wordpress",
+    "description": "AI SaaS",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/WPRiver",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/nexux-saas-landing-page-wordpress-theme/57933198",
+      "themeforest_preview": "https://preview.themeforest.net/item/nexux-saas-landing-page-wordpress-theme/full_screen_preview/57933198",
+      "themeforest_author_profile": "https://themeforest.net/user/WPRiver",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
     "slug": "monst-html",
@@ -31,7 +1771,11 @@
       "Pricing / services / blog layouts",
       "W3C-oriented markup"
     ],
-    "technologies": ["HTML", "Tailwind CSS", "JavaScript"],
+    "technologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript"
+    ],
     "official_site": "https://alithemes.com/products/monst-tailwind-saas-landing-page",
     "documentation": "https://wp.alithemes.com/html/monst/docs/",
     "demo_gallery": "https://wp.alithemes.com/html/monst/landing/",
@@ -40,27 +1784,51 @@
       "themeforest": "verified",
       "live_demo": "verified",
       "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/monst-tailwind-saas-landing-page/33907140",
+      "themeforest_preview": "https://preview.themeforest.net/item/monst-tailwind-saas-landing-page/full_screen_preview/33907140",
+      "themeforest_author_profile": "https://themeforest.net/user/alithemes",
+      "official_site_evidence": "AliThemes product page + wp.alithemes.com HTML demos for Monst.",
+      "demo_evidence": "https://wp.alithemes.com/html/monst/landing/",
+      "notes": ""
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:11:46.151Z"
     }
   },
   {
-    "slug": "plax-html",
-    "description": "Finance and fintech HTML template by bslthemes for digital banking, payments, wallets and financial SaaS marketing sites.",
-    "features": [
-      "Multiple fintech homepage variants",
-      "Payment and transfer storytelling sections",
-      "Security and rewards modules",
-      "FAQ and CTA patterns"
+    "slug": "dostart-html",
+    "description": "Dostart (HTML) by validthemes in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    "technologies": ["HTML", "CSS", "JavaScript"],
-    "official_site": "https://bslthemes.com/product/plax-banking-finance-fintech-wordpress-theme/",
+    "official_site": "",
     "documentation": "",
-    "demo_gallery": "https://html.bslthemes.com/plax-demo/",
-    "author_site": "https://bslthemes.com/",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/validthemes",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
-      "official_site": "verified"
-    }
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/dostart-startup-landing-page/23137204",
+      "themeforest_preview": "https://preview.themeforest.net/item/dostart-startup-landing-page/full_screen_preview/23137204",
+      "themeforest_author_profile": "https://themeforest.net/user/validthemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
     "slug": "anaton-html",
@@ -71,7 +1839,11 @@
       "Bootstrap 5",
       "Pricing, features, FAQ, blog"
     ],
-    "technologies": ["HTML", "Bootstrap 5", "JavaScript"],
+    "technologies": [
+      "HTML",
+      "Bootstrap 5",
+      "JavaScript"
+    ],
     "official_site": "https://validthemes.net/product/anaton-saas-landing-page-html-template/",
     "documentation": "",
     "demo_gallery": "https://validthemes.net/site-template/landing-page/anaton/",
@@ -80,125 +1852,1317 @@
       "themeforest": "verified",
       "live_demo": "verified",
       "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/anaton-saas-landing-page-template/44273730",
+      "themeforest_preview": "https://preview.themeforest.net/item/anaton-saas-landing-page-template/full_screen_preview/44273730",
+      "themeforest_author_profile": "https://themeforest.net/user/validthemes",
+      "official_site_evidence": "validthemes product page and site-template landing demo index.",
+      "demo_evidence": "https://validthemes.net/site-template/landing-page/anaton/",
+      "notes": ""
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:11:46.151Z"
     }
   },
   {
-    "slug": "finbank-html",
-    "description": "Banking and finance HTML template by ThemeKalia for loans, cards, brokerage and financial services sites.",
-    "features": [
-      "Multiple homepage demos",
-      "Banking service cards",
-      "FX rates and FAQ patterns",
-      "Bootstrap-based layout"
+    "slug": "saasify-html",
+    "description": "Saasify (HTML) by Theme-Junction in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    "technologies": ["HTML", "Bootstrap", "JavaScript"],
     "official_site": "",
     "documentation": "",
-    "demo_gallery": "https://fastwpdemo.com/newwp/finbank/",
-    "author_site": "https://themeforest.net/user/themekalia",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Theme-Junction",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
+      "live_demo": "unavailable",
       "official_site": "unavailable"
     },
-    "notes": "Dedicated Finbank product microsite was not found. Verified author demo is the ThemeKalia WordPress sibling demo on fastwpdemo.com; ThemeForest preview remains the primary listing preview."
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/saasify-startup-saas-landing-page-html5-template/48657992",
+      "themeforest_preview": "https://preview.themeforest.net/item/saasify-startup-saas-landing-page-html5-template/full_screen_preview/48657992",
+      "themeforest_author_profile": "https://themeforest.net/user/Theme-Junction",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
-    "slug": "bullion-html",
-    "description": "Forex broker and trading HTML template by ThemeKalia with multiple homepage layouts for brokerage and finance firms.",
-    "features": [
-      "3 homepage demos",
-      "30+ HTML pages",
-      "Bootstrap",
-      "Broker / markets / accounts patterns"
+    "slug": "soften-html",
+    "description": "Soften (HTML) by ThemeHt in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    "technologies": ["HTML", "Bootstrap", "JavaScript"],
     "official_site": "",
     "documentation": "",
-    "demo_gallery": "https://preview.themeplace.pro/?g=48360329",
-    "author_site": "https://themeforest.net/user/themekalia",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeHt",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
+      "live_demo": "unavailable",
       "official_site": "unavailable"
     },
-    "notes": "No standalone Bullion product website found. Author live demo is hosted on ThemeKalia's preview.themeplace.pro host (not ThemeForest iframe domain)."
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/soften-software-saas-landing-page/48672556",
+      "themeforest_preview": "https://preview.themeforest.net/item/soften-software-saas-landing-page/full_screen_preview/48672556",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeHt",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
-    "slug": "tradebro-html",
-    "description": "Forex broker HTML template by ThemeKalia covering brokerage, accounts, markets and trading platform storytelling.",
-    "features": [
-      "4 homepage demos",
-      "34+ HTML files",
-      "Bootstrap 5",
-      "Account-type and market pages"
+    "slug": "xotix-html",
+    "description": "Xotix (HTML) by Theme_Pure in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    "technologies": ["HTML", "Bootstrap 5", "JavaScript"],
     "official_site": "",
     "documentation": "",
-    "demo_gallery": "https://preview.themeplace.pro/?g=60206093",
-    "author_site": "https://themeforest.net/user/themekalia",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Theme_Pure",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
+      "live_demo": "unavailable",
       "official_site": "unavailable"
     },
-    "notes": "No dedicated TradeBro product website found beyond ThemeKalia author preview hosting."
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/xotix-software-saas-landing-page-template/24478701",
+      "themeforest_preview": "https://preview.themeforest.net/item/xotix-software-saas-landing-page-template/full_screen_preview/24478701",
+      "themeforest_author_profile": "https://themeforest.net/user/Theme_Pure",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
-    "slug": "fxtrade-html",
-    "description": "Forex broker Tailwind CSS HTML template by template_path for brokerage and trading marketing sites.",
-    "features": [
-      "2 homepage demos",
-      "Tailwind CSS",
-      "Broker marketing sections"
+    "slug": "axpos-elementor-kit",
+    "description": "Point of sale software",
+    "features": [],
+    "technologies": [
+      "WordPress"
     ],
-    "technologies": ["HTML", "Tailwind CSS", "JavaScript"],
     "official_site": "",
     "documentation": "",
-    "demo_gallery": "https://preview.themeplace.pro/?g=60230077",
-    "author_site": "https://themeforest.net/user/template_path",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/jegtheme",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
+      "live_demo": "unavailable",
       "official_site": "unavailable"
     },
-    "notes": "No independent Fxtrade product website verified. Author demo uses themeplace preview host."
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/axpos-point-of-sale-software-saas-landing-page-elementor-template-kit/48215159",
+      "themeforest_preview": "https://preview.themeforest.net/item/axpos-point-of-sale-software-saas-landing-page-elementor-template-kit/full_screen_preview/48215159",
+      "themeforest_author_profile": "https://themeforest.net/user/jegtheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   },
   {
-    "slug": "tradexy-html",
-    "description": "Forex and stock broker review / comparison affiliate HTML template by pixelaxis.",
+    "slug": "saasland-wordpress",
+    "description": "Multipurpose SaaS, startup, agency and IT WordPress theme by DroitThemes with 60+ home demos and extensive inner pages.",
     "features": [
-      "Broker review and comparison layouts",
-      "ApexCharts",
-      "Swiper / GSAP",
-      "Affiliate CTA patterns"
+      "60+ home demos",
+      "Elementor page builder",
+      "WooCommerce",
+      "WPML / RTL",
+      "One-click demo import",
+      "450+ Elementor blocks"
     ],
-    "technologies": ["HTML", "Bootstrap 5", "SCSS", "JavaScript"],
-    "official_site": "https://pixelaxis.net/marketplace/tradexy-forex-stock-broker-review-comparison-affiliate-html-template",
-    "documentation": "",
-    "demo_gallery": "https://pixelaxis.net/tradexy/",
-    "author_site": "https://pixelaxis.net/",
+    "technologies": [
+      "WordPress",
+      "Elementor",
+      "PHP"
+    ],
+    "official_site": "https://saasland.droitlab.com/",
+    "documentation": "https://saasland.droitlab.com/support/",
+    "demo_gallery": "https://saasland.droitlab.com/demo-page/",
+    "author_site": "https://droitthemes.com/",
     "verification": {
       "themeforest": "verified",
       "live_demo": "verified",
       "official_site": "verified"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/saasland-creative-wordpress-theme-for-saas-business/23362980",
+      "themeforest_preview": "https://preview.themeforest.net/item/saasland-creative-wordpress-theme-for-saas-business/full_screen_preview/23362980",
+      "themeforest_author_profile": "https://themeforest.net/user/DroitThemes",
+      "official_site_evidence": "DroitThemes Saasland product site saasland.droitlab.com; demo gallery linked from that domain.",
+      "demo_evidence": "https://saasland.droitlab.com/demo-page/",
+      "notes": ""
+    },
+    "review": {
+      "method": "manual",
+      "checked_at": "2026-12-07T04:11:46.151Z"
     }
   },
   {
-    "slug": "paypath-html",
-    "description": "Fintech payment-gateway style HTML template by Evonicmedia for online payment products.",
-    "features": ["Payment gateway marketing layout", "HTML5 template"],
-    "technologies": ["HTML", "JavaScript"],
+    "slug": "sassgen-html",
+    "description": "Sassgen (HTML) by rtralrayhan in SaaS & Startup. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "official_site": "",
     "documentation": "",
     "demo_gallery": "",
-    "author_site": "https://themeforest.net/user/evonicmedia",
+    "author_site": "https://themeforest.net/user/rtralrayhan",
     "verification": {
       "themeforest": "verified",
-      "live_demo": "verified",
+      "live_demo": "unavailable",
       "official_site": "unavailable"
     },
-    "notes": "Official author product website for PayPath was not verified beyond ThemeForest listing and preview."
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/sassgen-saas-landing-page-html-template/23868019",
+      "themeforest_preview": "https://preview.themeforest.net/item/sassgen-saas-landing-page-html-template/full_screen_preview/23868019",
+      "themeforest_author_profile": "https://themeforest.net/user/rtralrayhan",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "engitech-wordpress",
+    "description": "Engitech (WordPress) by OceanThemes in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/OceanThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/engitech-it-solutions-services-wordpress-theme/25892002",
+      "themeforest_preview": "https://preview.themeforest.net/item/engitech-it-solutions-services-wordpress-theme/full_screen_preview/25892002",
+      "themeforest_author_profile": "https://themeforest.net/user/OceanThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "restly-wordpress",
+    "description": "Restly (WordPress) by themepul in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/themepul",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/restly-it-solutions-technology-wordpress-theme/31941062",
+      "themeforest_preview": "https://preview.themeforest.net/item/restly-it-solutions-technology-wordpress-theme/full_screen_preview/31941062",
+      "themeforest_author_profile": "https://themeforest.net/user/themepul",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "braintech-wordpress",
+    "description": "Braintech (WordPress) by rs-theme in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/rs-theme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/braintech-technology-it-solutions-wordpress-theme/29621951",
+      "themeforest_preview": "https://preview.themeforest.net/item/braintech-technology-it-solutions-wordpress-theme/full_screen_preview/29621951",
+      "themeforest_author_profile": "https://themeforest.net/user/rs-theme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "mitech-html",
+    "description": "Mitech (HTML) by BootXperts in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/BootXperts",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/mitech-it-solutions-html-template/24906742",
+      "themeforest_preview": "https://preview.themeforest.net/item/mitech-it-solutions-html-template/full_screen_preview/24906742",
+      "themeforest_author_profile": "https://themeforest.net/user/BootXperts",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "techwix-html",
+    "description": "Techwix (HTML) by devthrow in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/devthrow",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/techwix-technology-it-solutions-html-template/45614189",
+      "themeforest_preview": "https://preview.themeforest.net/item/techwix-technology-it-solutions-html-template/full_screen_preview/45614189",
+      "themeforest_author_profile": "https://themeforest.net/user/devthrow",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "webteck-wordpress",
+    "description": "IT and AI technology",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/themeholy",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/webteck-it-solution-and-technology-wordpress-theme/50460704",
+      "themeforest_preview": "https://preview.themeforest.net/item/webteck-it-solution-and-technology-wordpress-theme/full_screen_preview/50460704",
+      "themeforest_author_profile": "https://themeforest.net/user/themeholy",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "itfirm-wordpress",
+    "description": "Itfirm (WordPress) by Case-Themes in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Case-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/itfirm-it-solutions-services-wordpress-theme/35002990",
+      "themeforest_preview": "https://preview.themeforest.net/item/itfirm-it-solutions-services-wordpress-theme/full_screen_preview/35002990",
+      "themeforest_author_profile": "https://themeforest.net/user/Case-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "nanosoft-wordpress",
+    "description": "Nanosoft (WordPress) by linethemes in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/linethemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/nanosoft-wp-theme-for-it-solutions-and-services-company/22064051",
+      "themeforest_preview": "https://preview.themeforest.net/item/nanosoft-wp-theme-for-it-solutions-and-services-company/full_screen_preview/22064051",
+      "themeforest_author_profile": "https://themeforest.net/user/linethemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "tanda-wordpress",
+    "description": "Tanda (WordPress) by WPRiver in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/WPRiver",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/tanda-technology-and-it-solutions-theme/30326021",
+      "themeforest_preview": "https://preview.themeforest.net/item/tanda-technology-and-it-solutions-theme/full_screen_preview/30326021",
+      "themeforest_author_profile": "https://themeforest.net/user/WPRiver",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "solutic-html",
+    "description": "Solutic (HTML) by WebsiteDesignTemplates in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/WebsiteDesignTemplates",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/solutic-it-solutions-and-services-html-template/39778713",
+      "themeforest_preview": "https://preview.themeforest.net/item/solutic-it-solutions-and-services-html-template/full_screen_preview/39778713",
+      "themeforest_author_profile": "https://themeforest.net/user/WebsiteDesignTemplates",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "techlink-wordpress",
+    "description": "TechLink (WordPress) by Mikado-Themes in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Mikado-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/techlink-technology-and-it-solutions-theme/30185488",
+      "themeforest_preview": "https://preview.themeforest.net/item/techlink-technology-and-it-solutions-theme/full_screen_preview/30185488",
+      "themeforest_author_profile": "https://themeforest.net/user/Mikado-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "neotech-wordpress",
+    "description": "Neotech (WordPress) by themelexus in IT & Technology. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/themelexus",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/neotech-technology-it-solutions-wordpress-theme/55209861",
+      "themeforest_preview": "https://preview.themeforest.net/item/neotech-technology-it-solutions-wordpress-theme/full_screen_preview/55209861",
+      "themeforest_author_profile": "https://themeforest.net/user/themelexus",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "avantage-wordpress",
+    "description": "Avantage (WordPress) by BoldThemes in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/BoldThemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/avantage-consulting-wordpress-theme/23821574",
+      "themeforest_preview": "https://preview.themeforest.net/item/avantage-consulting-wordpress-theme/full_screen_preview/23821574",
+      "themeforest_author_profile": "https://themeforest.net/user/BoldThemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "leroux-wordpress",
+    "description": "Leroux (WordPress) by Elated-Themes in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Elated-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/leroux-business-consulting/45918998",
+      "themeforest_preview": "https://preview.themeforest.net/item/leroux-business-consulting/full_screen_preview/45918998",
+      "themeforest_author_profile": "https://themeforest.net/user/Elated-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "herrington-wordpress",
+    "description": "Herrington (WordPress) by Bravis-Themes in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Bravis-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/herrington-business-consulting-wordpress-theme/53469711",
+      "themeforest_preview": "https://preview.themeforest.net/item/herrington-business-consulting-wordpress-theme/full_screen_preview/53469711",
+      "themeforest_author_profile": "https://themeforest.net/user/Bravis-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "consultix-wordpress",
+    "description": "Consultix (WordPress) by radiantthemes in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/radiantthemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/consultix-business-multipurpose-wordpress-theme/21093075",
+      "themeforest_preview": "https://preview.themeforest.net/item/consultix-business-multipurpose-wordpress-theme/full_screen_preview/21093075",
+      "themeforest_author_profile": "https://themeforest.net/user/radiantthemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "invena-html",
+    "description": "Invena (HTML) by ThemeWant in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeWant",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/invena-business-consulting-html-template/57353997",
+      "themeforest_preview": "https://preview.themeforest.net/item/invena-business-consulting-html-template/full_screen_preview/57353997",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeWant",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "solvior-html",
+    "description": "Solvior (HTML) by Theme-Junction in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Theme-Junction",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/solvior-business-consulting-html-template/57712312",
+      "themeforest_preview": "https://preview.themeforest.net/item/solvior-business-consulting-html-template/full_screen_preview/57712312",
+      "themeforest_author_profile": "https://themeforest.net/user/Theme-Junction",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "gurus-wordpress",
+    "description": "Gurus (WordPress) by Bravis-Themes in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Bravis-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/gurus-business-consulting-wordpress-theme/52575850",
+      "themeforest_preview": "https://preview.themeforest.net/item/gurus-business-consulting-wordpress-theme/full_screen_preview/52575850",
+      "themeforest_author_profile": "https://themeforest.net/user/Bravis-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "bizup-wordpress",
+    "description": "Bizup (WordPress) by rs-theme in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/rs-theme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/bizup-business-consulting-wordpress-theme/33409241",
+      "themeforest_preview": "https://preview.themeforest.net/item/bizup-business-consulting-wordpress-theme/full_screen_preview/33409241",
+      "themeforest_author_profile": "https://themeforest.net/user/rs-theme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "gerow-wordpress",
+    "description": "Gerow (WordPress) by ThemeDox in Consulting & Business. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/ThemeDox",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/gerow-business-consulting-wordpress-theme/47252925",
+      "themeforest_preview": "https://preview.themeforest.net/item/gerow-business-consulting-wordpress-theme/full_screen_preview/47252925",
+      "themeforest_author_profile": "https://themeforest.net/user/ThemeDox",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "accounting-wordpress",
+    "description": "Business, consulting and finance",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Anps",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/accounting-wp-business-theme-for-accountants/11444926",
+      "themeforest_preview": "https://preview.themeforest.net/item/accounting-wp-business-theme-for-accountants/full_screen_preview/11444926",
+      "themeforest_author_profile": "https://themeforest.net/user/Anps",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "arolax-wordpress",
+    "description": "Arolax (WordPress) by crowdyTheme in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/crowdyTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/arolax-creative-digital-agency-theme/53547630",
+      "themeforest_preview": "https://preview.themeforest.net/item/arolax-creative-digital-agency-theme/full_screen_preview/53547630",
+      "themeforest_author_profile": "https://themeforest.net/user/crowdyTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "axtra-html",
+    "description": "Axtra (HTML) by crowdyTheme in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/crowdyTheme",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/axtra-creative-digital-agency-html5-template/41772726",
+      "themeforest_preview": "https://preview.themeforest.net/item/axtra-creative-digital-agency-html5-template/full_screen_preview/41772726",
+      "themeforest_author_profile": "https://themeforest.net/user/crowdyTheme",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "cynic-html",
+    "description": "Cynic (HTML) by Axilthemes in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Axilthemes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/digital-agency-html-template/20268873",
+      "themeforest_preview": "https://preview.themeforest.net/item/digital-agency-html-template/full_screen_preview/20268873",
+      "themeforest_author_profile": "https://themeforest.net/user/Axilthemes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "gentium-wordpress",
+    "description": "Gentium (WordPress) by Pixerex in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Pixerex",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/gentium-a-creative-digital-agency-wordpress-theme/23271327",
+      "themeforest_preview": "https://preview.themeforest.net/item/gentium-a-creative-digital-agency-wordpress-theme/full_screen_preview/23271327",
+      "themeforest_author_profile": "https://themeforest.net/user/Pixerex",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "pitch-wordpress",
+    "description": "Agency and freelancer",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Select-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/pitch-a-theme-for-freelancers-and-agencies/13111699",
+      "themeforest_preview": "https://preview.themeforest.net/item/pitch-a-theme-for-freelancers-and-agencies/full_screen_preview/13111699",
+      "themeforest_author_profile": "https://themeforest.net/user/Select-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "diteck-wordpress",
+    "description": "Diteck (WordPress) by Opal_WP in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Opal_WP",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/diteck-digital-agency-wordpress-theme/55805694",
+      "themeforest_preview": "https://preview.themeforest.net/item/diteck-digital-agency-wordpress-theme/full_screen_preview/55805694",
+      "themeforest_author_profile": "https://themeforest.net/user/Opal_WP",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "troma-wordpress",
+    "description": "Troma (WordPress) by Case-Themes in Digital Agency. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/Case-Themes",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/troma-creative-digital-agency-wordpress-theme/22823313",
+      "themeforest_preview": "https://preview.themeforest.net/item/troma-creative-digital-agency-wordpress-theme/full_screen_preview/22823313",
+      "themeforest_author_profile": "https://themeforest.net/user/Case-Themes",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "streamit-wordpress",
+    "description": "OTT and video",
+    "features": [],
+    "technologies": [
+      "WordPress"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/iqonicdesign",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/streamit-video-streaming-wordpress-theme/29772881",
+      "themeforest_preview": "https://preview.themeforest.net/item/streamit-video-streaming-wordpress-theme/full_screen_preview/29772881",
+      "themeforest_author_profile": "https://themeforest.net/user/iqonicdesign",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "streamlab-html",
+    "description": "Streamlab (HTML) by gentechtreedesign in Streaming & Media. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/gentechtreedesign",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/streamlab-video-streaming-html5-template/31440830",
+      "themeforest_preview": "https://preview.themeforest.net/item/streamlab-video-streaming-html5-template/full_screen_preview/31440830",
+      "themeforest_author_profile": "https://themeforest.net/user/gentechtreedesign",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "digiflex-html",
+    "description": "Digiflex (HTML) by themezinho in Streaming & Media. Official product microsite not yet verified.",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/themezinho",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/digiflex-online-movie-streaming-html-template/29559848",
+      "themeforest_preview": "https://preview.themeforest.net/item/digiflex-online-movie-streaming-html-template/full_screen_preview/29559848",
+      "themeforest_author_profile": "https://themeforest.net/user/themezinho",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "streamo-html",
+    "description": "Netflix-like",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/HasTech",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/streamo-media-streaming-app-site-bootstrap-4-template/23103505",
+      "themeforest_preview": "https://preview.themeforest.net/item/streamo-media-streaming-app-site-bootstrap-4-template/full_screen_preview/23103505",
+      "themeforest_author_profile": "https://themeforest.net/user/HasTech",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "akademi-dashboard",
+    "description": "School management admin",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/dexignlabs",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/akademi-school-and-education-management-admin-dashboard-template/45653925",
+      "themeforest_preview": "https://preview.themeforest.net/item/akademi-school-and-education-management-admin-dashboard-template/full_screen_preview/45653925",
+      "themeforest_author_profile": "https://themeforest.net/user/dexignlabs",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "preskool-dashboard",
+    "description": "School, college ERP and LMS admin",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/dreamstechnologies",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/preskool-bootstrap-admin-html-template/29532878",
+      "themeforest_preview": "https://preview.themeforest.net/item/preskool-bootstrap-admin-html-template/full_screen_preview/29532878",
+      "themeforest_author_profile": "https://themeforest.net/user/dreamstechnologies",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
+  },
+  {
+    "slug": "luma-dashboard",
+    "description": "LMS admin",
+    "features": [],
+    "technologies": [
+      "HTML",
+      "Dashboard UI"
+    ],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/FrontendMatter",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "unavailable",
+      "official_site": "unavailable"
+    },
+    "evidence": {
+      "themeforest_product": "https://themeforest.net/item/luma-education-platform-lms-admin-template/26541343",
+      "themeforest_preview": "https://preview.themeforest.net/item/luma-education-platform-lms-admin-template/full_screen_preview/26541343",
+      "themeforest_author_profile": "https://themeforest.net/user/FrontendMatter",
+      "official_site_evidence": "",
+      "demo_evidence": "",
+      "notes": "Baseline enrichment only. ThemeForest listing and author profile confirmed from catalogue data; no independent official product website claimed."
+    },
+    "review": {
+      "method": "automated",
+      "checked_at": "2026-12-07T04:11:46.151Z"
+    },
+    "notes": "Official developer website search not completed beyond ThemeForest author profile. Recorded as unavailable rather than invented."
   }
 ]

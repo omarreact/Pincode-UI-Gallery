@@ -2,16 +2,6 @@ import enrichmentsData from "@/data/enrichments.json";
 import demoPagesData from "@/data/demo-pages.json";
 import { picks, type Pick } from "@/lib/picks";
 
-export type VerificationLevel =
-  | "verified"
-  | "unverified"
-  | "unavailable"
-  | "verified-official-source"
-  | "verified-themeforest-product"
-  | "verified-live-demo"
-  | "public-source-available"
-  | "source-not-available";
-
 export type SourceStatus =
   | "verified-official-source"
   | "verified-themeforest-product"
@@ -19,6 +9,17 @@ export type SourceStatus =
   | "public-source-available"
   | "source-not-available"
   | "unverified";
+
+export type VerifyFlag = "verified" | "unverified" | "unavailable";
+
+export interface SourceEvidence {
+  themeforest_product?: string;
+  themeforest_preview?: string;
+  themeforest_author_profile?: string;
+  official_site_evidence?: string;
+  demo_evidence?: string;
+  notes?: string;
+}
 
 export interface Enrichment {
   slug: string;
@@ -30,9 +31,16 @@ export interface Enrichment {
   demo_gallery: string;
   author_site: string;
   verification: {
-    themeforest: "verified" | "unverified";
-    live_demo: "verified" | "unverified";
-    official_site: "verified" | "unverified" | "unavailable";
+    themeforest: VerifyFlag;
+    live_demo: VerifyFlag;
+    official_site: VerifyFlag;
+  };
+  /** How the official/demo identity was established. */
+  evidence?: SourceEvidence;
+  /** Manual curator review vs automated link check. */
+  review?: {
+    method: "manual" | "automated" | "mixed";
+    checked_at?: string;
   };
   notes?: string;
 }
@@ -52,10 +60,29 @@ export interface DemoPage {
   view_source: string;
 }
 
+/** Faceted discovery progress — separate from Pick.status rebuild flag. */
+export interface DiscoveryFacets {
+  themeforestProduct: VerifyFlag;
+  officialAuthorSite: VerifyFlag;
+  authorDemo: VerifyFlag;
+  innerPagesDiscovered: number;
+  rebuildAvailable: boolean;
+}
+
+export type DiscoveryCardStatus =
+  | "converted"
+  | "official-source-verified"
+  | "author-demo-verified"
+  | "themeforest-verified"
+  | "awaiting-source";
+
 export interface EnrichedPick extends Pick {
   enrichment?: Enrichment;
   demoPages: DemoPage[];
   hasDiscovery: boolean;
+  facets: DiscoveryFacets;
+  cardStatus: DiscoveryCardStatus;
+  cardStatusLabel: string;
 }
 
 export const enrichments = enrichmentsData as Enrichment[];
@@ -113,29 +140,78 @@ export function getDemoPage(id: string) {
   return demoPages.find((p) => p.id === id);
 }
 
-export function getEnrichedPick(slug: string): EnrichedPick | undefined {
-  const pick = picks.find((p) => p.slug === slug);
-  if (!pick) return undefined;
-  const enrichment = getEnrichment(slug);
+export function themeForestAuthorProfile(author: string) {
+  const handle = author.trim();
+  if (!handle) return "";
+  return `https://themeforest.net/user/${encodeURIComponent(handle)}`;
+}
+
+export function deriveFacets(pick: Pick, enrichment?: Enrichment, pages: DemoPage[] = []): DiscoveryFacets {
+  const rebuildAvailable = pick.status === "converted";
+  const themeforestProduct: VerifyFlag =
+    enrichment?.verification.themeforest ?? (pick.url ? "verified" : "unverified");
+  const officialAuthorSite: VerifyFlag = enrichment?.verification.official_site ?? "unavailable";
+  const hasAuthorDemo = Boolean(pick.author_demo || enrichment?.demo_gallery);
+  // ThemeForest iframe preview alone is NOT an author demo.
+  const authorDemo: VerifyFlag =
+    enrichment?.verification.live_demo ?? (hasAuthorDemo ? "verified" : "unavailable");
+
   return {
-    ...pick,
-    enrichment,
-    demoPages: getDemoPagesForPick(slug),
-    hasDiscovery: Boolean(enrichment) || getDemoPagesForPick(slug).length > 0,
+    themeforestProduct,
+    officialAuthorSite,
+    authorDemo,
+    innerPagesDiscovered: pages.length,
+    rebuildAvailable,
   };
 }
 
+export function deriveCardStatus(facets: DiscoveryFacets): DiscoveryCardStatus {
+  // Rebuild availability stays a first-class signal, then discovery progress.
+  if (facets.rebuildAvailable) return "converted";
+  if (facets.officialAuthorSite === "verified") return "official-source-verified";
+  if (facets.authorDemo === "verified" || facets.innerPagesDiscovered > 0) return "author-demo-verified";
+  if (facets.themeforestProduct === "verified") return "themeforest-verified";
+  return "awaiting-source";
+}
+
+export function cardStatusLabel(status: DiscoveryCardStatus) {
+  switch (status) {
+    case "converted":
+      return "Converted rebuild";
+    case "official-source-verified":
+      return "Official source verified";
+    case "author-demo-verified":
+      return "Author demo verified";
+    case "themeforest-verified":
+      return "ThemeForest verified";
+    default:
+      return "Awaiting source";
+  }
+}
+
+export function enrichPick(pick: Pick): EnrichedPick {
+  const enrichment = getEnrichment(pick.slug);
+  const pages = getDemoPagesForPick(pick.slug);
+  const facets = deriveFacets(pick, enrichment, pages);
+  const cardStatus = deriveCardStatus(facets);
+  return {
+    ...pick,
+    enrichment,
+    demoPages: pages,
+    hasDiscovery: Boolean(enrichment) || pages.length > 0,
+    facets,
+    cardStatus,
+    cardStatusLabel: cardStatusLabel(cardStatus),
+  };
+}
+
+export function getEnrichedPick(slug: string): EnrichedPick | undefined {
+  const pick = picks.find((p) => p.slug === slug);
+  return pick ? enrichPick(pick) : undefined;
+}
+
 export function getEnrichedPicks(): EnrichedPick[] {
-  return picks.map((pick) => {
-    const enrichment = getEnrichment(pick.slug);
-    const pages = getDemoPagesForPick(pick.slug);
-    return {
-      ...pick,
-      enrichment,
-      demoPages: pages,
-      hasDiscovery: Boolean(enrichment) || pages.length > 0,
-    };
-  });
+  return picks.map(enrichPick);
 }
 
 export function authorDemoFor(pick: Pick, enrichment?: Enrichment) {
@@ -162,4 +238,15 @@ export function sourceStatusLabel(status: SourceStatus) {
 
 export function absoluteOrLocal(url: string) {
   return url.startsWith("http") || url.startsWith("/") ? url : `https://${url}`;
+}
+
+export function formatTechnologies(format: string): string[] {
+  const f = format.toLowerCase();
+  if (f.includes("tailwind")) return ["HTML", "Tailwind CSS", "JavaScript"];
+  if (f.includes("next")) return ["React", "Next.js"];
+  if (f.includes("react")) return ["React"];
+  if (f.includes("wordpress") || f.includes("elementor")) return ["WordPress"];
+  if (f.includes("dashboard")) return ["HTML", "Dashboard UI"];
+  if (f.includes("html")) return ["HTML", "CSS", "JavaScript"];
+  return [format];
 }

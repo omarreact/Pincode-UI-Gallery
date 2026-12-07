@@ -3,13 +3,20 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Design } from "@/data/designs";
+import {
+  type DiscoveryCardStatus,
+  type EnrichedPick,
+  enrichPick,
+} from "@/lib/discovery";
 import { hueFor, type Pick } from "@/lib/picks";
 
 type Filter = "all" | "original" | "reference" | "themeforest";
+type DiscoveryFilter = "all" | DiscoveryCardStatus;
 
 interface Item {
   id: string;
   family: Exclude<Filter, "all">;
+  discovery: DiscoveryCardStatus | "design";
   search: string;
   node: React.ReactNode;
 }
@@ -66,14 +73,14 @@ function DesignCard({ d, index }: { d: Design; index: number }) {
   );
 }
 
-function PickCard({ p, index }: { p: Pick; index: number }) {
+function PickCard({ p, index }: { p: EnrichedPick; index: number }) {
   const hue = hueFor(p.category);
-  const note = p.note || `${p.category} home page layout by ${p.author}.`;
-  const status = p.status === "converted" ? "Converted" : "Awaiting source";
+  const note = p.enrichment?.description || p.note || `${p.category} home page layout by ${p.author}.`;
   return (
     <article
       data-testid="pick-card"
       data-family="themeforest"
+      data-discovery-status={p.cardStatus}
       className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface"
     >
       <div className="flex items-center justify-between px-5 py-3 text-xs text-muted">
@@ -97,11 +104,20 @@ function PickCard({ p, index }: { p: Pick; index: number }) {
         </div>
         <p className="text-sm leading-relaxed text-muted">{note}</p>
         <ul className="mt-auto flex flex-wrap gap-2 pt-2">
-          {[p.category, p.author, status].map((t) => (
-            <li key={t} className="rounded-full border border-line px-3 py-1 text-xs text-muted">
+          {[p.category, p.author, p.cardStatusLabel].map((t) => (
+            <li
+              key={t}
+              data-testid={t === p.cardStatusLabel ? "discovery-status" : undefined}
+              className="rounded-full border border-line px-3 py-1 text-xs text-muted"
+            >
               {t}
             </li>
           ))}
+          {p.facets.innerPagesDiscovered > 0 ? (
+            <li className="rounded-full border border-line px-3 py-1 text-xs text-muted">
+              {p.facets.innerPagesDiscovered} matched pages
+            </li>
+          ) : null}
         </ul>
       </div>
       <div className="grid grid-cols-3 border-t border-line text-sm font-medium">
@@ -121,29 +137,53 @@ function PickCard({ p, index }: { p: Pick; index: number }) {
 
 export function Gallery({ designs, picks }: { designs: Design[]; picks: Pick[] }) {
   const [filter, setFilter] = useState<Filter>("all");
+  const [discoveryFilter, setDiscoveryFilter] = useState<DiscoveryFilter>("all");
   const [query, setQuery] = useState("");
+
+  const enriched = useMemo(() => picks.map(enrichPick), [picks]);
 
   const items = useMemo<Item[]>(
     () => [
       ...designs.map((d, i) => ({
         id: `d-${d.slug}`,
         family: d.family,
+        discovery: "design" as const,
         search: [d.name, d.tone, d.description, ...d.tags, d.family].join(" ").toLowerCase(),
         node: <DesignCard d={d} index={i} />,
       })),
-      ...picks.map((p, i) => ({
+      ...enriched.map((p, i) => ({
         id: `p-${p.slug}`,
         family: "themeforest" as const,
-        search: [p.name, p.category, p.format, p.author, p.note, p.status].join(" ").toLowerCase(),
+        discovery: p.cardStatus,
+        search: [
+          p.name,
+          p.category,
+          p.format,
+          p.author,
+          p.note,
+          p.status,
+          p.cardStatusLabel,
+          p.enrichment?.description,
+          ...(p.enrichment?.technologies ?? []),
+        ]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase(),
         node: <PickCard p={p} index={i + designs.length} />,
       })),
     ],
-    [designs, picks],
+    [designs, enriched],
   );
 
   const count = (f: Filter) => (f === "all" ? items.length : items.filter((i) => i.family === f).length);
   const q = query.trim().toLowerCase();
-  const visible = items.filter((i) => (filter === "all" || i.family === filter) && (!q || i.search.includes(q)));
+  const visible = items.filter((i) => {
+    if (filter !== "all" && i.family !== filter) return false;
+    if (discoveryFilter !== "all" && i.family === "themeforest" && i.discovery !== discoveryFilter) return false;
+    if (discoveryFilter !== "all" && i.family !== "themeforest") return false;
+    if (q && !i.search.includes(q)) return false;
+    return true;
+  });
 
   const tabs: { key: Filter; label: string }[] = [
     { key: "all", label: "All designs" },
@@ -152,46 +192,74 @@ export function Gallery({ designs, picks }: { designs: Design[]; picks: Pick[] }
     { key: "themeforest", label: "ThemeForest picks" },
   ];
 
+  const discoveryTabs: { key: DiscoveryFilter; label: string }[] = [
+    { key: "all", label: "Any discovery" },
+    { key: "official-source-verified", label: "Official verified" },
+    { key: "author-demo-verified", label: "Author demo" },
+    { key: "themeforest-verified", label: "ThemeForest only" },
+    { key: "converted", label: "Converted" },
+  ];
+
   return (
     <section aria-labelledby="library-heading" className="mx-auto w-full max-w-7xl px-5 pb-24 sm:px-8">
       <h2 id="library-heading" className="sr-only">
         Design library
       </h2>
       <div className="sticky top-0 z-20 -mx-5 border-b border-line bg-bg/90 px-5 py-4 backdrop-blur sm:-mx-8 sm:px-8">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-          <div role="group" aria-label="Design collection filters" className="flex flex-wrap gap-2">
-            {tabs.map((t) => (
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <div role="group" aria-label="Design collection filters" className="flex flex-wrap gap-2">
+              {tabs.map((t) => (
+                <button
+                  key={t.key}
+                  type="button"
+                  data-filter={t.key}
+                  aria-pressed={filter === t.key}
+                  onClick={() => setFilter(t.key)}
+                  className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
+                    filter === t.key
+                      ? "border-accent bg-accent text-accent-ink"
+                      : "border-line text-ink hover:border-muted"
+                  }`}
+                >
+                  {t.label} <span className="ml-1 opacity-70">{count(t.key)}</span>
+                </button>
+              ))}
+            </div>
+            <div className="flex items-center gap-4">
+              <label className="relative block w-full lg:w-80">
+                <span className="sr-only">Search designs</span>
+                <input
+                  id="design-search"
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Search name, category, author, tech, status"
+                  className="w-full rounded-full border border-line bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-muted"
+                />
+              </label>
+              <p id="result-count" role="status" aria-live="polite" className="whitespace-nowrap text-sm text-muted">
+                {visible.length} of {items.length} designs
+              </p>
+            </div>
+          </div>
+          <div role="group" aria-label="Discovery status filters" className="flex flex-wrap gap-2">
+            {discoveryTabs.map((t) => (
               <button
                 key={t.key}
                 type="button"
-                data-filter={t.key}
-                aria-pressed={filter === t.key}
-                onClick={() => setFilter(t.key)}
-                className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
-                  filter === t.key
+                data-discovery-filter={t.key}
+                aria-pressed={discoveryFilter === t.key}
+                onClick={() => setDiscoveryFilter(t.key)}
+                className={`rounded-full border px-3 py-1.5 text-xs font-medium ${
+                  discoveryFilter === t.key
                     ? "border-accent bg-accent text-accent-ink"
-                    : "border-line text-ink hover:border-muted"
+                    : "border-line text-muted hover:border-muted hover:text-ink"
                 }`}
               >
-                {t.label} <span className="ml-1 opacity-70">{count(t.key)}</span>
+                {t.label}
               </button>
             ))}
-          </div>
-          <div className="flex items-center gap-4">
-            <label className="relative block w-full lg:w-80">
-              <span className="sr-only">Search designs</span>
-              <input
-                id="design-search"
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search name, category, author, tag"
-                className="w-full rounded-full border border-line bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-muted"
-              />
-            </label>
-            <p id="result-count" role="status" aria-live="polite" className="whitespace-nowrap text-sm text-muted">
-              {visible.length} of {items.length} designs
-            </p>
           </div>
         </div>
       </div>
@@ -205,6 +273,7 @@ export function Gallery({ designs, picks }: { designs: Design[]; picks: Pick[] }
             onClick={() => {
               setQuery("");
               setFilter("all");
+              setDiscoveryFilter("all");
             }}
             className="mt-6 rounded-full border border-line px-5 py-2.5 text-sm font-medium hover:border-muted"
           >

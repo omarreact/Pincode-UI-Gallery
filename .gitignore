@@ -44,3 +44,6 @@ next-env.d.ts
 themeforest/*/source/
 /test-results/
 /playwright-report/
+
+# generated discovery HTTP probe report
+/tools/discovery-http-report.json
