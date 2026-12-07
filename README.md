@@ -1,9 +1,10 @@
 # Pincode UI Gallery
 
-A Next.js gallery of homepage layouts for client websites.
+A Next.js gallery of homepage layouts for client websites — plus a ThemeForest **discovery** layer that traces picks to official author sites and individual demo pages matched to project content.
 
 - **11 finished designs** (5 original directions, 6 reference editions). Each is a standalone static site served at `/d/<slug>/` and previewed at `/designs/<slug>/`.
-- **100 ThemeForest picks**: links to public listings and live previews, queued for rebuilds in HTML, Tailwind CSS and vanilla JavaScript. See [`themeforest/README.md`](themeforest/README.md).
+- **100 ThemeForest picks**: listings, previews, and dossiers at `/picks/<slug>/`. See [`themeforest/README.md`](themeforest/README.md).
+- **Matched demo pages** at `/pages/`: verified official demos and in-repo rebuilds filtered by Forex CRM, white label, liquidity, payments, and related topics. Research notes in [`themeforest/DISCOVERY.md`](themeforest/DISCOVERY.md).
 - **An original starter page** at `/starter/` that keeps its copy in `content.json`.
 
 ## Commands
@@ -21,13 +22,15 @@ The browser tests use Playwright. Install the browser once with `npx playwright 
 
 | Path | What it holds |
 | --- | --- |
-| `src/app` | Gallery page, design preview route, sitemap, robots |
-| `src/components` | Gallery (filters and search) and device preview |
+| `src/app` | Gallery, design preview, pick dossiers, matched pages, sitemap, robots |
+| `src/components` | Gallery, device preview, demo-page cards, pages browser |
 | `src/data/designs.ts` | Metadata for the 11 designs |
-| `src/data/picks.json` | The 100 ThemeForest picks (single source of truth) |
+| `src/data/picks.json` | The 100 ThemeForest picks (catalogue) |
+| `src/data/enrichments.json` | Verified official sites, tech stack, verification status |
+| `src/data/demo-pages.json` | Individual selected demo pages + content match notes |
 | `public/d/<slug>/` | The static designs, untouched |
 | `public/starter/` | The original starter page |
-| `themeforest/` | Workflow documents for turning a pick into a page |
+| `themeforest/` | Workflow + discovery research documents |
 
 Static designs live under `/d/` because Next.js does not serve `index.html` for a folder in `public/`. `next.config.ts` rewrites `/d/<path>/` to its `index.html` and sets `trailingSlash: true` so relative links inside the designs keep working.
 

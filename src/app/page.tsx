@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { Gallery } from "@/components/Gallery";
 import { designs } from "@/data/designs";
+import { demoPages } from "@/lib/discovery";
 import { picks } from "@/lib/picks";
 
 export default function Home() {
@@ -13,7 +15,7 @@ export default function Home() {
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
           {designs.length} finished homepage designs you can open and reuse, plus {picks.length} ThemeForest layouts
-          shortlisted for rebuilds in plain HTML, Tailwind CSS and JavaScript.
+          shortlisted for rebuilds — with {demoPages.length} individual demo pages matched to broker and fintech content.
         </p>
         <dl className="mt-10 flex flex-wrap gap-x-12 gap-y-6">
           <div>
@@ -25,21 +27,28 @@ export default function Home() {
             <dd className="text-3xl font-semibold">{picks.length}</dd>
           </div>
           <div>
+            <dt className="text-sm text-muted">Matched demo pages</dt>
+            <dd className="text-3xl font-semibold">{demoPages.length}</dd>
+          </div>
+          <div>
             <dt className="text-sm text-muted">In the library</dt>
             <dd className="text-3xl font-semibold">{total}</dd>
           </div>
         </dl>
         <div className="mt-10 flex flex-wrap gap-3">
+          <Link href="/pages/" className="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-ink">
+            Matched demo pages
+          </Link>
+          <a href="#library-heading" className="rounded-full border border-line px-6 py-3 text-sm font-semibold">
+            Browse the library
+          </a>
           <a
             href="/starter/"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-ink"
+            className="rounded-full border border-line px-6 py-3 text-sm font-semibold"
           >
             Open the starter page <span aria-hidden="true">↗</span>
-          </a>
-          <a href="#library-heading" className="rounded-full border border-line px-6 py-3 text-sm font-semibold">
-            Browse the library
           </a>
         </div>
       </header>

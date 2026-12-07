@@ -8,9 +8,10 @@
     "start": "next start",
     "lint": "eslint",
     "validate:picks": "node scripts/validate-picks.mjs",
+    "validate:discovery": "node scripts/validate-discovery.mjs",
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test",
-    "test": "npm run validate:picks && npm run check:originality && npm run lint && npm run typecheck && npm run build && npm run test:e2e",
+    "test": "npm run validate:picks && npm run validate:discovery && npm run check:originality && npm run lint && npm run typecheck && npm run build && npm run test:e2e",
     "check:originality": "node scripts/check-originality.mjs"
   },
   "dependencies": {

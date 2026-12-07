@@ -57,17 +57,33 @@ test("every ThemeForest card links out safely and demo links match the data", as
   await page.locator("[data-filter=themeforest]").click();
   const cards = page.getByTestId("pick-card");
   await expect(cards).toHaveCount(100);
-  const links = await cards.locator("a").evaluateAll((as) => as.map((a) => ({ href: a.href, target: a.target, rel: a.rel })));
-  expect(links).toHaveLength(200);
-  for (const l of links) {
-    expect(l.target).toBe("_blank");
+  const links = await cards.locator("a").evaluateAll((as) =>
+    as.map((a) => ({ href: a.href, target: a.target, rel: a.rel, text: a.textContent.trim() })),
+  );
+  // Each card: Dossier (internal) + Live/Author demo + ThemeForest
+  expect(links).toHaveLength(300);
+  const external = links.filter((l) => l.target === "_blank");
+  expect(external).toHaveLength(200);
+  for (const l of external) {
     expect(l.rel).toContain("noopener");
   }
   const hrefs = new Set(links.map((l) => l.href));
   for (const p of picks) {
-    expect(hrefs.has(p.demo)).toBe(true);
     expect(hrefs.has(p.url)).toBe(true);
+    if (p.author_demo) expect(hrefs.has(p.author_demo)).toBe(true);
+    else expect(hrefs.has(p.demo)).toBe(true);
   }
+});
+
+test("discovery routes render for enriched picks and matched pages", async ({ page }) => {
+  await page.goto("/picks/saasland-wordpress/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Saasland");
+  await expect(page.getByText("Verified Official Source").first()).toBeVisible();
+  await page.goto("/pages/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Individual pages");
+  await expect(page.getByTestId("demo-page-card").first()).toBeVisible();
+  await page.goto("/pages/saasland-crm-software/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("CRM Software");
 });
 
 test("all 11 static designs open at their final URL with assets", async ({ page, request }) => {

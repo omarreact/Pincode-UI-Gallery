@@ -7,10 +7,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Pincode UI Gallery — homepage layouts for client sites",
   description:
-    "A working library of 11 finished homepage designs and 100 ThemeForest layout references, queued for rebuilds in HTML, Tailwind CSS and JavaScript.",
+    "Homepage designs plus ThemeForest discovery: official author demos and individual pages matched to Forex white-label, CRM, liquidity and payment content.",
   openGraph: {
     title: "Pincode UI Gallery",
-    description: "11 homepage designs and 100 ThemeForest layout references.",
+    description: "Design discovery for broker and fintech homepage layouts.",
     type: "website",
   },
 };

@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "saasland-wordpress",
+    "description": "Multipurpose SaaS, startup, agency and IT WordPress theme by DroitThemes with 60+ home demos and extensive inner pages.",
+    "features": [
+      "60+ home demos",
+      "Elementor page builder",
+      "WooCommerce",
+      "WPML / RTL",
+      "One-click demo import",
+      "450+ Elementor blocks"
+    ],
+    "technologies": ["WordPress", "Elementor", "PHP"],
+    "official_site": "https://saasland.droitlab.com/",
+    "documentation": "https://saasland.droitlab.com/support/",
+    "demo_gallery": "https://saasland.droitlab.com/demo-page/",
+    "author_site": "https://droitthemes.com/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    }
+  },
+  {
+    "slug": "monst-html",
+    "description": "Tailwind CSS SaaS and startup landing-page HTML kit by AliThemes with multiple homepage and utility pages.",
+    "features": [
+      "5 homepage demos",
+      "18 inner pages",
+      "Tailwind CSS",
+      "Pricing / services / blog layouts",
+      "W3C-oriented markup"
+    ],
+    "technologies": ["HTML", "Tailwind CSS", "JavaScript"],
+    "official_site": "https://alithemes.com/products/monst-tailwind-saas-landing-page",
+    "documentation": "https://wp.alithemes.com/html/monst/docs/",
+    "demo_gallery": "https://wp.alithemes.com/html/monst/landing/",
+    "author_site": "https://alithemes.com/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    }
+  },
+  {
+    "slug": "plax-html",
+    "description": "Finance and fintech HTML template by bslthemes for digital banking, payments, wallets and financial SaaS marketing sites.",
+    "features": [
+      "Multiple fintech homepage variants",
+      "Payment and transfer storytelling sections",
+      "Security and rewards modules",
+      "FAQ and CTA patterns"
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "official_site": "https://bslthemes.com/product/plax-banking-finance-fintech-wordpress-theme/",
+    "documentation": "",
+    "demo_gallery": "https://html.bslthemes.com/plax-demo/",
+    "author_site": "https://bslthemes.com/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    }
+  },
+  {
+    "slug": "anaton-html",
+    "description": "AI and SaaS landing-page HTML template by validthemes with multiple conversion-focused home demos.",
+    "features": [
+      "6+ homepage variations",
+      "35+ inner pages",
+      "Bootstrap 5",
+      "Pricing, features, FAQ, blog"
+    ],
+    "technologies": ["HTML", "Bootstrap 5", "JavaScript"],
+    "official_site": "https://validthemes.net/product/anaton-saas-landing-page-html-template/",
+    "documentation": "",
+    "demo_gallery": "https://validthemes.net/site-template/landing-page/anaton/",
+    "author_site": "https://validthemes.net/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    }
+  },
+  {
+    "slug": "finbank-html",
+    "description": "Banking and finance HTML template by ThemeKalia for loans, cards, brokerage and financial services sites.",
+    "features": [
+      "Multiple homepage demos",
+      "Banking service cards",
+      "FX rates and FAQ patterns",
+      "Bootstrap-based layout"
+    ],
+    "technologies": ["HTML", "Bootstrap", "JavaScript"],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://fastwpdemo.com/newwp/finbank/",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "Dedicated Finbank product microsite was not found. Verified author demo is the ThemeKalia WordPress sibling demo on fastwpdemo.com; ThemeForest preview remains the primary listing preview."
+  },
+  {
+    "slug": "bullion-html",
+    "description": "Forex broker and trading HTML template by ThemeKalia with multiple homepage layouts for brokerage and finance firms.",
+    "features": [
+      "3 homepage demos",
+      "30+ HTML pages",
+      "Bootstrap",
+      "Broker / markets / accounts patterns"
+    ],
+    "technologies": ["HTML", "Bootstrap", "JavaScript"],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=48360329",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No standalone Bullion product website found. Author live demo is hosted on ThemeKalia's preview.themeplace.pro host (not ThemeForest iframe domain)."
+  },
+  {
+    "slug": "tradebro-html",
+    "description": "Forex broker HTML template by ThemeKalia covering brokerage, accounts, markets and trading platform storytelling.",
+    "features": [
+      "4 homepage demos",
+      "34+ HTML files",
+      "Bootstrap 5",
+      "Account-type and market pages"
+    ],
+    "technologies": ["HTML", "Bootstrap 5", "JavaScript"],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=60206093",
+    "author_site": "https://themeforest.net/user/themekalia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No dedicated TradeBro product website found beyond ThemeKalia author preview hosting."
+  },
+  {
+    "slug": "fxtrade-html",
+    "description": "Forex broker Tailwind CSS HTML template by template_path for brokerage and trading marketing sites.",
+    "features": [
+      "2 homepage demos",
+      "Tailwind CSS",
+      "Broker marketing sections"
+    ],
+    "technologies": ["HTML", "Tailwind CSS", "JavaScript"],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "https://preview.themeplace.pro/?g=60230077",
+    "author_site": "https://themeforest.net/user/template_path",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "No independent Fxtrade product website verified. Author demo uses themeplace preview host."
+  },
+  {
+    "slug": "tradexy-html",
+    "description": "Forex and stock broker review / comparison affiliate HTML template by pixelaxis.",
+    "features": [
+      "Broker review and comparison layouts",
+      "ApexCharts",
+      "Swiper / GSAP",
+      "Affiliate CTA patterns"
+    ],
+    "technologies": ["HTML", "Bootstrap 5", "SCSS", "JavaScript"],
+    "official_site": "https://pixelaxis.net/marketplace/tradexy-forex-stock-broker-review-comparison-affiliate-html-template",
+    "documentation": "",
+    "demo_gallery": "https://pixelaxis.net/tradexy/",
+    "author_site": "https://pixelaxis.net/",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "verified"
+    }
+  },
+  {
+    "slug": "paypath-html",
+    "description": "Fintech payment-gateway style HTML template by Evonicmedia for online payment products.",
+    "features": ["Payment gateway marketing layout", "HTML5 template"],
+    "technologies": ["HTML", "JavaScript"],
+    "official_site": "",
+    "documentation": "",
+    "demo_gallery": "",
+    "author_site": "https://themeforest.net/user/evonicmedia",
+    "verification": {
+      "themeforest": "verified",
+      "live_demo": "verified",
+      "official_site": "unavailable"
+    },
+    "notes": "Official author product website for PayPath was not verified beyond ThemeForest listing and preview."
+  }
+]
